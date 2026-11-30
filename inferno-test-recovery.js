@@ -1,0 +1,7 @@
+'use strict';
+// Parent-authorized one-time recovery. Preserve every battle and learning event.
+const INFERNO_TEST_RECOVERY={id:'parent-test-2026-11-13',day:'2026-11-13',cutoff:'2026-11-13T07:36:23Z'};
+function recoverParentInfernoTest(){let fix=INFERNO_TEST_RECOVERY;if(infernoDay()!==fix.day||S.infernoTestRecovery?.id===fix.id)return;let c=combatState(),ids=c.runs.filter(r=>infernoDay(r.ended)===fix.day&&r.ended<=fix.cutoff&&['defeat','retreat'].includes(r.outcome)).map(r=>r.id);if(c.active?.hp===0&&c.active.started<=fix.cutoff)ids.push(c.active.id);S.infernoTestRecovery={id:fix.id,day:fix.day,runIds:[...new Set(ids)],applied:new Date().toISOString()};save()}
+const testRecoveryAllowance=infernoAllowance;infernoAllowance=function(){let a=testRecoveryAllowance(),fix=S.infernoTestRecovery;if(fix?.day!==a.day)return a;let ignored=new Set(fix.runIds),p=infernoPolicy(),n=combatState().runs.filter(r=>ignored.has(r.id)&&r.ended>=p.since&&infernoDay(r.ended)===a.day&&['defeat','retreat'].includes(r.outcome)).length;return {...a,failed:Math.max(0,a.failed-n),left:Math.max(0,2+a.bonus-Math.max(0,a.failed-n)),testFailuresRestored:n}};
+const testRecoveryValid=valid;valid=function(s){if(!testRecoveryValid(s))return false;let f=s.infernoTestRecovery;return !f||f.id===INFERNO_TEST_RECOVERY.id&&f.day===INFERNO_TEST_RECOVERY.day&&Number.isFinite(Date.parse(f.applied))&&Array.isArray(f.runIds)&&f.runIds.every(x=>typeof x==='string')&&new Set(f.runIds).size===f.runIds.length};
+recoverParentInfernoTest();render();

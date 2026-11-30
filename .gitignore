@@ -1,0 +1,8 @@
+# 作答紀錄含孩子個資，一律不進 repo
+TingZhen_*
+*完整存檔*
+*存檔*.json
+*_complete_*.json
+/*.txt
+inbox/
+raw/

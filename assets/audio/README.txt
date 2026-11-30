@@ -1,0 +1,1 @@
+Six original English example sentences. Synthesized with en-US-AriaNeural at -10% speed via edge-tts on 2026-11-09. These are actual local MP3 assets, not human recordings. Playback completion gates listening answer options. No student audio is collected.

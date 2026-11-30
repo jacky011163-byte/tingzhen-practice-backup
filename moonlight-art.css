@@ -1,0 +1,123 @@
+#app .focus-daily.panel {
+  background: #faf1d8;
+  color: #233931;
+  border: 1px solid #aa8c53;
+}
+#app .focus-daily :is(h1, h2) { color: #19362f; }
+#app .focus-task-grid article { background: #eee4c8; border-color: #b49c68; }
+#app .focus-daily button, #app .focus-bonus button, #app .moonlight-routes button { min-height: 44px; }
+#app .focus-daily button.primary:not(:disabled), #app .focus-bonus button.primary:not(:disabled) {
+  color: #fff6df;
+  background: #214c43;
+  border: 1px solid #aa8c53;
+}
+#app .moonlight-scene {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(330px, 46vw, 560px);
+  margin: 16px 0;
+  padding: clamp(16px, 3vw, 32px);
+  border: 1px solid #b29561;
+  border-radius: 16px;
+  background-color: #142b38;
+  background-position: center;
+  background-size: cover;
+  box-shadow: 0 12px 30px #07142180;
+}
+.moonlight-scene--moonlight-academy { background-image: url('assets/moonlight-academy.jpg'); }
+.moonlight-scene--rune-gate { background-image: url('assets/rune-gate.jpg'); }
+#app .moonlight-scene h2 {
+  align-self: start;
+  margin: 0;
+  padding: .35em .7em;
+  background: #102735;
+  color: #fff5de;
+  border-radius: 8px;
+  font-size: clamp(22px, 3vw, 36px);
+}
+.moonlight-routes { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; }
+#app .moonlight-routes button {
+  flex: 0 1 230px;
+  margin: 0;
+  color: #fff5de;
+  background: #183a37;
+  border: 1px solid #c5a873;
+}
+#app .moonlight-routes button:hover { background: #28554a; }
+#app .moonlight-routes button:focus-visible { outline: 3px solid #fff1bc; outline-offset: 3px; }
+.grammar-helper img.grammar-helper-avatar { object-fit: contain; max-height: 80px; }
+@media (max-width: 600px) {
+  #app .moonlight-scene { min-height: 360px; }
+  .moonlight-routes { flex-direction: column; }
+  #app .moonlight-routes button { flex: auto; width: 100%; }
+}
+
+/* Keep the task title, progress and action together at phone widths. */
+#app .focus-task {
+  border: 1px solid #b49c68;
+  border-radius: .85rem;
+  background: #f4ead0;
+  padding: .85rem;
+}
+#app .focus-task[data-recommended] {
+  background: #e5eddb;
+  border-color: #557658;
+  box-shadow: inset .2rem 0 #557658;
+}
+#app .focus-task .focus-task-info { display: block; min-width: 0; }
+#app .focus-task .focus-task-title,
+#app .focus-task .focus-task-meter {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+#app .focus-task .focus-task-title { flex-wrap: wrap; }
+#app .focus-task .focus-task-title h2 { margin: 0; }
+#app .focus-task .focus-task-status {
+  display: inline-block;
+  margin: 0;
+  color: #31483e;
+  background: #ffffff8c;
+  border-radius: 1rem;
+  padding: .15rem .45rem;
+  font-size: .8125rem;
+  line-height: 1.35;
+}
+#app .focus-task .focus-task-meter { margin-top: .55rem; }
+#app .focus-task .focus-task-meter progress {
+  width: auto;
+  min-width: 0;
+  flex: 1;
+  height: .5rem;
+  margin: 0;
+  accent-color: #486b50;
+}
+#app .focus-task .focus-task-meter span { white-space: nowrap; margin: 0; }
+#app .focus-task .focus-task-actions { display: grid; gap: .35rem; margin-top: .7rem; }
+#app .focus-task .focus-task-actions button { min-height: 44px; margin: 0; font-size: .9375rem; }
+#app .focus-task .focus-task-actions button:not(.primary):not(:disabled) {
+  color: #233931;
+  border: 1px solid #557658;
+  background: #fdf8e9;
+}
+#app .focus-task .focus-task-actions button:disabled { color: #4e5849; background: #e9e2ce; opacity: 1; }
+#app .focus-cn-task.focus-task .focus-task-actions { flex: 0 0 auto; margin: 0; }
+@media (max-width: 600px) {
+  #app .focus-task-grid { grid-template-columns: minmax(0, 1fr); }
+  #app .focus-task-grid .focus-task,
+  #app .focus-cn-task.focus-task {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(6.25rem, auto);
+    align-items: center;
+    gap: .75rem;
+  }
+  #app .focus-cn-task.focus-task button { min-width: 0; }
+  #app .focus-task .focus-task-actions { margin-top: 0; }
+  #app .focus-task .focus-task-actions button { padding: .45rem .55rem; }
+}
+@media (max-width: 340px) {
+  #app .focus-task-grid .focus-task,
+  #app .focus-cn-task.focus-task { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  #app .focus-cn-task.focus-task button { width: 100%; }
+}

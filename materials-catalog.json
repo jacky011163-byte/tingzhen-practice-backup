@@ -1,0 +1,7117 @@
+{
+  "files": [
+    {
+      "id": "0a87a5d57ca30a62",
+      "name": "(上課+作業答案)115-Unit 29 連綴動詞＆授與動詞.pdf",
+      "relative": "上課資料&解答\\(上課+作業答案)115-Unit 29 連綴動詞＆授與動詞.pdf",
+      "category": "上課資料&解答",
+      "bytes": 2162374,
+      "sha256": "0a87a5d57ca30a627797aa37b8a21a124f597ce6f2ecfbb324599a7b023e2e93",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 40,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 34,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 67,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 80,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 247,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 118,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 82,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 35,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 98,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 49,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 64,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 54,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 80,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 65,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 191,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 115,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 123,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 25,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 195,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 184,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 170,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 288,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 233,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 12,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 92,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 25,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 31,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 16,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 184,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 43,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 204,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 364,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 249,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 225,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 111,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 118,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 22,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 482,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 492,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 539,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 259,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 690,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 276,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 589,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 249,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 275,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 306,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 480,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 313,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 472,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 612,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 599,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 447,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 481,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 301,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 58,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "7497b8582c617ec8",
+      "name": "(上課內容+作業答案)115-Unit 26 形容詞原級比較級.pdf",
+      "relative": "上課資料&解答\\(上課內容+作業答案)115-Unit 26 形容詞原級比較級.pdf",
+      "category": "上課資料&解答",
+      "bytes": 1718356,
+      "sha256": "7497b8582c617ec8f5c67aa7fa9b93a7574b27ed053ba03b3b1ab0af279a2e7b",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 40,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 30,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 126,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 12,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 12,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 4,
+          "chars": 56,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 144,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 40,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 116,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 58,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 142,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 50,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 117,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 13,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 12,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 9,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 227,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 11,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 11,
+          "chars": 34,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 229,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 82,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 29,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 199,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 89,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 103,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 20,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 170,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 141,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 174,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 81,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 122,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 24,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 116,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 54,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 55,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 33,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 110,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 52,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 91,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 58,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 87,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 24,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 466,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 506,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 407,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 495,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 91,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 165,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 326,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 224,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 512,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 221,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 569,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 164,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 514,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 183,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 344,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 377,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 574,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 275,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 41,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 555,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 42,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 581,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 43,
+          "chars": 254,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 393,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 44,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 58,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "bf232218af9e80f1",
+      "name": "(上課內容+作業答案)115-Unit 27 形容詞最高級及情狀副詞.pdf",
+      "relative": "上課資料&解答\\(上課內容+作業答案)115-Unit 27 形容詞最高級及情狀副詞.pdf",
+      "category": "上課資料&解答",
+      "bytes": 2747415,
+      "sha256": "bf232218af9e80f1f342fbf1c66498d663fe2f849b140940406816a06180e27a",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 42,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 36,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 125,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 67,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 223,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 49,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 167,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 73,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 216,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 60,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 179,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 369,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 31,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 280,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 21,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 61,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 5,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 11,
+          "chars": 85,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 114,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 17,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 112,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 14,
+          "chars": 35,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 134,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 40,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 146,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 132,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 21,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 285,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 21,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 12,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 19,
+          "chars": 51,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 100,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 53,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 133,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 41,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 95,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 34,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 135,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 49,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 26,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 188,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 69,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 105,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 40,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 83,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 115,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 55,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 107,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 134,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 83,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 214,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 91,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 97,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 136,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 76,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 132,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 422,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 142,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 290,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 37,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 438,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 388,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 429,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 519,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 41,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 403,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 42,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 291,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 43,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 476,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 44,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 218,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 45,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 339,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 46,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 188,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 47,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 696,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 48,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 322,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 49,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 995,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 50,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 520,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 51,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 614,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 52,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 588,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 53,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 508,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 54,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 229,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 55,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 604,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 56,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 546,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 57,
+          "chars": 151,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 344,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 58,
+          "chars": 240,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 368,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 59,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 57,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "9b9d7664a5dfba6c",
+      "name": "(上課內容+作業答案)115-Unit 28 情狀副詞及其三級變化(修).pdf",
+      "relative": "上課資料&解答\\(上課內容+作業答案)115-Unit 28 情狀副詞及其三級變化(修).pdf",
+      "category": "上課資料&解答",
+      "bytes": 2009449,
+      "sha256": "9b9d7664a5dfba6c971ce2b8f1d00c4d43de4b9da8c7106b6793d9cabca3155c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 41,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 35,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 14,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 105,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 107,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 214,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 160,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 231,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 67,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 107,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 76,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 126,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 253,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 75,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 100,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 444,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 660,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 70,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 334,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 59,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 309,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 41,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 280,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 243,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 444,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 197,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 260,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 389,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 175,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 572,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 171,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 21,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 491,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 552,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 576,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 69,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 266,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 670,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 165,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 447,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 288,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 445,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 222,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 465,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 436,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 687,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 380,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 168,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 350,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 419,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 427,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 58,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "36a5490afd7b8247",
+      "name": "(上課內容+作業答案)115-Unit 30 使役動詞＆情緒動詞＆感官動詞.pdf",
+      "relative": "上課資料&解答\\(上課內容+作業答案)115-Unit 30 使役動詞＆情緒動詞＆感官動詞.pdf",
+      "category": "上課資料&解答",
+      "bytes": 1958339,
+      "sha256": "36a5490afd7b82479cbbaeca84a9c213a66afc5b373868aca437689a820a457e",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 45,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 39,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 116,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 175,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 104,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 159,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 75,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 124,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 453,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 14,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 13,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 7,
+          "chars": 29,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 151,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 28,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 190,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 25,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 85,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 508,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 86,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 154,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 150,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 322,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 51,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 158,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 114,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 238,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 16,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 391,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 557,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 543,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 628,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 641,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 272,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 159,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 563,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 197,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 533,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 475,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1015,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 436,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 635,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 385,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 637,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 721,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 57,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "866f6cbac4f78ef3",
+      "name": "(上課內容+作業答案)115-Unit 31 Review(IV).pdf",
+      "relative": "上課資料&解答\\(上課內容+作業答案)115-Unit 31 Review(IV).pdf",
+      "category": "上課資料&解答",
+      "bytes": 2726353,
+      "sha256": "866f6cbac4f78ef3e462adc4017172e1456cc9f74adf427d94358fe111b8d4d0",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 32,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 45,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 399,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 455,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 15,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 15,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 5,
+          "chars": 26,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 249,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 330,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 52,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 254,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 42,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 275,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 6,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 10,
+          "chars": 34,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 206,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 36,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 277,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 30,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 246,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 15,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 649,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 25,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 207,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 56,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 330,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 6,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 6,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 17,
+          "chars": 59,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 396,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 179,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 19,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 343,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 22,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 183,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 10,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 10,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 22,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 357,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 434,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 531,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 613,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 604,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 254,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 497,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 279,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 100,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 915,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 636,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 757,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 583,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 118,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 152,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 311,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 165,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 295,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 57,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "ec76ab7a6f5a287a",
+      "name": "115-6私  Unit 25-1010(1011)卷(Ans).pdf",
+      "relative": "上課資料&解答\\115-6私  Unit 25-1010(1011)卷(Ans).pdf",
+      "category": "上課資料&解答",
+      "bytes": 955094,
+      "sha256": "ec76ab7a6f5a287a1e7ca7c228f716a4323174597df7b02ea4db65a6f21718fb",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1864,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1323,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2180,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1656,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1742,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1267,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 1804,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1357,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 1371,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1167,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 1709,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1302,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 1414,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1201,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 1413,
+          "status": "text_unverified",
+          "imageObjects": 3,
+          "ocrCompleted": true,
+          "ocrChars": 1476,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 1022,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 593,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "6747088fc3a5e4dd",
+      "name": "115-6私  Unit 28-1031(1101)卷(Ans).pdf",
+      "relative": "上課資料&解答\\115-6私  Unit 28-1031(1101)卷(Ans).pdf",
+      "category": "上課資料&解答",
+      "bytes": 1171564,
+      "sha256": "6747088fc3a5e4dd2c42b397c7cd92cd306186e9a55f99ffc55ad1c05e099c75",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1755,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1280,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1948,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1421,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1900,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1429,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 2096,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1572,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 1628,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 1266,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 818,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 1449,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 1315,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1194,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 2385,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 1847,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 572,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 300,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "edc54c05474fc1ab",
+      "name": "115-6私複測卷25答案.pdf",
+      "relative": "上課資料&解答\\115-6私複測卷25答案.pdf",
+      "category": "上課資料&解答",
+      "bytes": 373553,
+      "sha256": "edc54c05474fc1abd33f7af0b08d872bc68f81de57a41d7c3d48c8bdfc14ad2f",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2990,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 2107,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2274,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1580,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "fd86b09f7eac009d",
+      "name": "115六私英文練習卷U26（形容詞及三級變化）解答.pdf",
+      "relative": "上課資料&解答\\115六私英文練習卷U26（形容詞及三級變化）解答.pdf",
+      "category": "上課資料&解答",
+      "bytes": 121973,
+      "sha256": "fd86b09f7eac009d73255110051a6a2352790933663e26247b43df3895ed8e27",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1687,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1316,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "757e123f9fbda89f",
+      "name": "115六私英文練習卷U28（情狀副詞及三級變化）解答.pdf",
+      "relative": "上課資料&解答\\115六私英文練習卷U28（情狀副詞及三級變化）解答.pdf",
+      "category": "上課資料&解答",
+      "bytes": 218944,
+      "sha256": "757e123f9fbda89f86e6391c7223793a1141d12e8c884272778bc324ce1e1ceb",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1877,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1529,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 719,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 580,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "f9672768952efd54",
+      "name": "115六私英文練習卷U29（連綴動詞及授予動詞）解答.pdf",
+      "relative": "上課資料&解答\\115六私英文練習卷U29（連綴動詞及授予動詞）解答.pdf",
+      "category": "上課資料&解答",
+      "bytes": 129403,
+      "sha256": "f9672768952efd5457b7c67b6714ed8ff0bedd7e840a8db7bf0ddae6c806a653",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1583,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1339,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 464,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 366,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "aaf4c6730e4af4fe",
+      "name": "115單字UNIT28解答.pdf",
+      "relative": "上課資料&解答\\115單字UNIT28解答.pdf",
+      "category": "上課資料&解答",
+      "bytes": 140302,
+      "sha256": "aaf4c6730e4af4fe51680d32d63b8f43266104ad5b58e700f0e38819da8734eb",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1822,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1206,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "470d59c6bcfbc1af",
+      "name": "六私1012題目答案卷.pdf",
+      "relative": "上課資料&解答\\六私1012題目答案卷.pdf",
+      "category": "上課資料&解答",
+      "bytes": 267918,
+      "sha256": "470d59c6bcfbc1af4772cb87e9e503ebea33ae12abfcb6ca060131f62008de22",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2106,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1582,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1991,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1534,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1971,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1529,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 1794,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1378,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "1134215e5785a53b",
+      "name": "六私1102練習卷-解析卷全.pdf",
+      "relative": "上課資料&解答\\六私1102練習卷-解析卷全.pdf",
+      "category": "上課資料&解答",
+      "bytes": 145913,
+      "sha256": "1134215e5785a53ba22573038709ddbe937ac42a7814a69123fbcc19ba47657d",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1822,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1446,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1792,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1449,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1867,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1538,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 720,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 599,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "4849b7d000157d7c",
+      "name": "英文單元18-練習卷答案.pdf",
+      "relative": "上課資料&解答\\英文單元18-練習卷答案.pdf",
+      "category": "上課資料&解答",
+      "bytes": 173431,
+      "sha256": "4849b7d000157d7cf848cba821d9ac15752dc0e5cd97f6b970f39b1a4255a6fa",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1159,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 900,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1497,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1208,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "3490c5f89546ec67",
+      "name": "英文單元19-上課資料.pdf",
+      "relative": "上課資料&解答\\英文單元19-上課資料.pdf",
+      "category": "上課資料&解答",
+      "bytes": 2089188,
+      "sha256": "3490c5f89546ec673b951b5cf9ce815f04b3d91837323157d9b8a897834ba9d2",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 54,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 47,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 3,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 3,
+          "chars": 24,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 117,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 19,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 150,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 130,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 10,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 7,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 102,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 9,
+          "chars": 171,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 271,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 11,
+          "chars": 26,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 158,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 13,
+          "chars": 209,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 258,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 6,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 5,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 15,
+          "chars": 16,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 164,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 2,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 17,
+          "chars": 23,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 92,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 18,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 19,
+          "chars": 156,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 74,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 163,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 176,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 15,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 14,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 22,
+          "chars": 30,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 136,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 23,
+          "chars": 2,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 24,
+          "chars": 30,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 132,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 26,
+          "chars": 69,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 317,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 6,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 28,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 167,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 30,
+          "chars": 153,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 159,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 242,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 184,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 275,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 27,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 246,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 27,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 246,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 36,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 396,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 351,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 322,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 408,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 414,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 41,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 171,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 42,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 500,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 43,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 330,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 44,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 755,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 45,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 460,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 46,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 815,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 47,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 250,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 48,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 600,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 49,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 413,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 50,
+          "chars": 128,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 268,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 51,
+          "chars": 172,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 259,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 52,
+          "chars": 173,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 188,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 53,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 38,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "d910af9315eb7104",
+      "name": "英文單元21-練習卷答案.pdf",
+      "relative": "上課資料&解答\\英文單元21-練習卷答案.pdf",
+      "category": "上課資料&解答",
+      "bytes": 145775,
+      "sha256": "d910af9315eb7104a250b10ebffc9a2253b353085bb0d43e149084a5aabda24c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1806,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1381,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 144,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 113,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "402db79973da89af",
+      "name": "英文單元23-上課資料.pdf",
+      "relative": "上課資料&解答\\英文單元23-上課資料.pdf",
+      "category": "上課資料&解答",
+      "bytes": 1447570,
+      "sha256": "402db79973da89af89cd538a491a56dae76968f0d2cb347fd4fc1743cf566916",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 56,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 47,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 3,
+          "chars": 36,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 127,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 5,
+          "chars": 55,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 406,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 7,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 7,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 76,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 9,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 204,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 127,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 126,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 12,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 10,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 12,
+          "chars": 54,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 88,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 14,
+          "chars": 173,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 200,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 15,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 12,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 16,
+          "chars": 37,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 59,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 18,
+          "chars": 209,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 171,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 7,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 20,
+          "chars": 124,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 152,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 99,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 109,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 4,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 4,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 23,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 3,
+          "ocrCompleted": true,
+          "ocrChars": 455,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 466,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 7,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 26,
+          "chars": 110,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 189,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 18,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 16,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 28,
+          "chars": 144,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 156,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 18,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 16,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 30,
+          "chars": 62,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 196,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 14,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 11,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 32,
+          "chars": 29,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 39,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 33,
+          "chars": 229,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 153,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 229,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 225,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 36,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 359,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 464,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 414,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 391,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 449,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 41,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 122,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 42,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 705,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 43,
+          "chars": 15,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 282,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 44,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 683,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 45,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 185,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 46,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 609,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 47,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 323,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 48,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 685,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 49,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 535,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 50,
+          "chars": 211,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 418,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 51,
+          "chars": 44,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 37,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "5836e25d2dc2cf7a",
+      "name": "英文單元24-上課資料.pdf",
+      "relative": "上課資料&解答\\英文單元24-上課資料.pdf",
+      "category": "上課資料&解答",
+      "bytes": 1585825,
+      "sha256": "5836e25d2dc2cf7a51455c2c7bff77793b81e2b0b789d9b76887df2d053d16f6",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 32,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 2,
+          "chars": 39,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 28,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 3,
+          "chars": 64,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 313,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 37,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 145,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 110,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 167,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 38,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 356,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 33,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 267,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 26,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 314,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 29,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 261,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 194,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 395,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 36,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 140,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 47,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 214,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 13,
+          "chars": 72,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 172,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 14,
+          "chars": 176,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 279,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 15,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 307,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 16,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 404,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 17,
+          "chars": 14,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 13,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 18,
+          "chars": 22,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 538,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 19,
+          "chars": 17,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 760,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 20,
+          "chars": 12,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 862,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 21,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 476,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 22,
+          "chars": 8,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 8,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 23,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 544,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 24,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 445,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 25,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 452,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 26,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 422,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 27,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 3,
+          "ocrCompleted": true,
+          "ocrChars": 425,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 28,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 524,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 29,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 410,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 30,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 137,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 31,
+          "chars": 17,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 534,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 32,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 152,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 33,
+          "chars": 12,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 756,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 34,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 181,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 35,
+          "chars": 7,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 858,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 36,
+          "chars": 9,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 172,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 37,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 511,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 38,
+          "chars": 3,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 265,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 39,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 460,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 40,
+          "chars": 11,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 469,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 41,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 781,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 42,
+          "chars": 5,
+          "status": "needs_ocr",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 425,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 43,
+          "chars": 265,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 352,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 44,
+          "chars": 66,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 58,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "82ba58261d166c2f",
+      "name": "英文單元24-練習卷答案.pdf",
+      "relative": "上課資料&解答\\英文單元24-練習卷答案.pdf",
+      "category": "上課資料&解答",
+      "bytes": 146790,
+      "sha256": "82ba58261d166c2f29a9c958df988feb482147c2f05a80ac217b9469e2553e1c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1693,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1292,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 593,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 469,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "1f1ebe5fc0f4adaa",
+      "name": "英文第一次模擬考-答案.pdf",
+      "relative": "上課資料&解答\\英文第一次模擬考-答案.pdf",
+      "category": "上課資料&解答",
+      "bytes": 84339,
+      "sha256": "1f1ebe5fc0f4adaa127473fb00bcdeb6fa6e8cda46dafe1adc5a7eb5a01eb992",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 203,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 140,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "192a9f09a7f5b6b1",
+      "name": "英文單元14-單字題目.pdf",
+      "relative": "單字&例句\\英文單元14-單字題目.pdf",
+      "category": "單字&例句",
+      "bytes": 189961,
+      "sha256": "192a9f09a7f5b6b1b5a1e1db6a5ba9020f677c23fc73b369a029196771825d6d",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 420,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 163,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1583,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 678,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "88698776740866cb",
+      "name": "英文單元15-單字題目.pdf",
+      "relative": "單字&例句\\英文單元15-單字題目.pdf",
+      "category": "單字&例句",
+      "bytes": 183008,
+      "sha256": "88698776740866cb08f587f8af102b776069930b7034095b16578a29b5f8fd6e",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 373,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 44,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1608,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 711,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "35b3860339f6fcd8",
+      "name": "英文單元18-單字題目和答案(1).pdf",
+      "relative": "單字&例句\\英文單元18-單字題目和答案(1).pdf",
+      "category": "單字&例句",
+      "bytes": 231468,
+      "sha256": "35b3860339f6fcd85c4d6e8d94ba1880be71824a9fd31fb74a627a62f2041bf5",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 891,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 535,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "fe821437e71e6d5e",
+      "name": "英文單元18-單字題目和答案.pdf",
+      "relative": "單字&例句\\英文單元18-單字題目和答案.pdf",
+      "category": "單字&例句",
+      "bytes": 182197,
+      "sha256": "fe821437e71e6d5eeb70c4cfb12d5c65fbc130114d995800faf846bb5e1bd52e",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1383,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 908,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "d9211d004b442096",
+      "name": "英文單元21-單字題目和答案.pdf",
+      "relative": "單字&例句\\英文單元21-單字題目和答案.pdf",
+      "category": "單字&例句",
+      "bytes": 130815,
+      "sha256": "d9211d004b4420968da2d4f1352ada4a4c1d73d701b309950da9348db221535e",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1779,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1207,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "fe310d916b260bbb",
+      "name": "英文單元22-單字題目與答案.pdf",
+      "relative": "單字&例句\\英文單元22-單字題目與答案.pdf",
+      "category": "單字&例句",
+      "bytes": 239382,
+      "sha256": "fe310d916b260bbb604c28abadac3a7d8b372bf9658310cca0aecbb1e74fa170",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1346,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 843,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "74dd0c46147b1c4e",
+      "name": "英文單元24-單字題目和答案.pdf",
+      "relative": "單字&例句\\英文單元24-單字題目和答案.pdf",
+      "category": "單字&例句",
+      "bytes": 183473,
+      "sha256": "74dd0c46147b1c4e67c3d8a7e751370a046ed35292916719c4318429f9f6157f",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1600,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1183,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "36faf08c553bdfe5",
+      "name": "英文單元26單字.pdf",
+      "relative": "單字&例句\\英文單元26單字.pdf",
+      "category": "單字&例句",
+      "bytes": 4813530,
+      "sha256": "36faf08c553bdfe5107c0f044624c9b9969c2071c6a7ef1dc2c5030fab28aad8",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 355,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 448,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 401,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 375,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "bddfbb62441b7aaa",
+      "name": "英文單元27單字.pdf",
+      "relative": "單字&例句\\英文單元27單字.pdf",
+      "category": "單字&例句",
+      "bytes": 4435187,
+      "sha256": "bddfbb62441b7aaafdb3a7c79368269a8d0b9c873ea0f3048fe7f013b81ce6a4",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 468,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 529,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 450,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 469,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "c098341f2e1abaf2",
+      "name": "英文單元28單字.pdf",
+      "relative": "單字&例句\\英文單元28單字.pdf",
+      "category": "單字&例句",
+      "bytes": 5220754,
+      "sha256": "c098341f2e1abaf21c1c06b78724520b7cb25e3278f18315e8e3442120e94be7",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 284,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 266,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 234,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 161,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "cb132cecbc4567f6",
+      "name": "英文單元29.30單字.pdf",
+      "relative": "單字&例句\\英文單元29.30單字.pdf",
+      "category": "單字&例句",
+      "bytes": 18668922,
+      "sha256": "cb132cecbc4567f6c49dd4fe0243bc790f82f9648a499f47d25724ed0f1f076a",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 555,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 546,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 574,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 538,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 45,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 47,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 51,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 68,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 41,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 50,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 11,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 50,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 12,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 35,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 13,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 21,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        },
+        {
+          "page": 14,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 10,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": true
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "0f04e1df4b8b7afe",
+      "name": "1018英文週考卷-庭榛作答.pdf",
+      "relative": "考卷\\1018英文週考卷-庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 11386166,
+      "sha256": "0f04e1df4b8b7afeb1686c149001bbee1e48e9aeafca31cf6e67a5d4415820de",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1417,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1797,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1485,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1018,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1657,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1029,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "0af2273ff793fa7a",
+      "name": "115-6私複測卷24.pdf",
+      "relative": "考卷\\115-6私複測卷24.pdf",
+      "category": "考卷",
+      "bytes": 326035,
+      "sha256": "0af2273ff793fa7a997d2952c6e453022be5de4e698e9ff09b112b5d2f060907",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2934,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2046,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2379,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1521,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "2a936f1cfcc46cf4",
+      "name": "115-6私複測卷25庭榛作答.pdf",
+      "relative": "考卷\\115-6私複測卷25庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 2844414,
+      "sha256": "2a936f1cfcc46cf46c12d2ec68f6c0c639ed2d6ce27eef8021ff042846d4a20e",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2053,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1474,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "ba90629760b503ab",
+      "name": "六私1005-題目卷.pdf",
+      "relative": "考卷\\六私1005-題目卷.pdf",
+      "category": "考卷",
+      "bytes": 157988,
+      "sha256": "ba90629760b503ab0f42c12d457fe6add5e67acdd24229ee1dc2de89bd21eb48",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2853,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1949,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2113,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1405,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "7ccbe7f8170b7195",
+      "name": "六私1012題目庭榛作答.pdf",
+      "relative": "考卷\\六私1012題目庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 5001554,
+      "sha256": "7ccbe7f8170b71953196939a387a5df623e2836611d0a2d8fe27d9b106092618",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1519,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1664,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 353,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "37d8536badcf40b3",
+      "name": "英文0921-題目.doc",
+      "relative": "考卷\\英文0921-題目.doc",
+      "category": "考卷",
+      "bytes": 136192,
+      "sha256": "37d8536badcf40b38f2fd61cabe1e0017f73786c9673238fa1af1c4c39c092fb",
+      "pages": [],
+      "error": "legacy_doc_layout_unverified",
+      "textExtracted": true,
+      "conversionNote": "已抽取Word二進位文字，版面圖表未核對"
+    },
+    {
+      "id": "1d79489b3ab2f31b",
+      "name": "英文1109考試卷.pdf",
+      "relative": "考卷\\英文1109考試卷.pdf",
+      "category": "考卷",
+      "bytes": 2950871,
+      "sha256": "1d79489b3ab2f31bb54e0ef89bbdd2483539ea19d602e17060eda4146cfef846",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1797,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2067,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 583,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "fd7c4cee1242df74",
+      "name": "英文UNIT26練習卷-庭榛作答.pdf",
+      "relative": "考卷\\英文UNIT26練習卷-庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 2938420,
+      "sha256": "fd7c4cee1242df74ad5a46419ab6958a183fb904b29a67832052826463ae22bf",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2360,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1875,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "3f991f8d33ed0cdd",
+      "name": "英文單元1到9-題目和解答.pdf",
+      "relative": "考卷\\英文單元1到9-題目和解答.pdf",
+      "category": "考卷",
+      "bytes": 4192145,
+      "sha256": "3f991f8d33ed0cdd5d6d0587a86612f202b542282588df2f6f85a7ba127712ec",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 1568,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1066,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1612,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1096,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1441,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1065,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 1293,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 968,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 701,
+          "status": "text_unverified",
+          "imageObjects": 2,
+          "ocrCompleted": true,
+          "ocrChars": 780,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 1991,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1537,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 2122,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1671,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 1807,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1416,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "5cd41809de027197",
+      "name": "英文單元21-題目和解答.pdf",
+      "relative": "考卷\\英文單元21-題目和解答.pdf",
+      "category": "考卷",
+      "bytes": 946783,
+      "sha256": "5cd41809de0271971941e9cd9bb5e407e565bbae32822ab0a00f9b66c392d33c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2297,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1639,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2223,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1646,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 2031,
+          "status": "text_unverified",
+          "imageObjects": 4,
+          "ocrCompleted": true,
+          "ocrChars": 1550,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 2680,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2120,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 2365,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1845,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 1557,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1188,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 678,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 543,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "f52e73f083334b5e",
+      "name": "英文單元22-複測卷題目與答案.pdf",
+      "relative": "考卷\\英文單元22-複測卷題目與答案.pdf",
+      "category": "考卷",
+      "bytes": 346202,
+      "sha256": "f52e73f083334b5ed98e538f60cc0d27a15248ee772f500be44c00442f00fa4d",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2686,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1890,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2001,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1371,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "0b56d91096db02eb",
+      "name": "英文單元23-複測卷題目與答案.pdf",
+      "relative": "考卷\\英文單元23-複測卷題目與答案.pdf",
+      "category": "考卷",
+      "bytes": 337426,
+      "sha256": "0b56d91096db02ebe1a8c271c8d5800e029577c6baffc559ba4603579871885d",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2623,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1828,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 2033,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1369,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "3eed2c1c425eba58",
+      "name": "英文單元23-題目和解答.pdf",
+      "relative": "考卷\\英文單元23-題目和解答.pdf",
+      "category": "考卷",
+      "bytes": 521485,
+      "sha256": "3eed2c1c425eba58068127e5cf247fdadd3045c4312c613027951c06ba09f730",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 2177,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1513,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1917,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1436,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 1731,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1309,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 2532,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 2018,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 2266,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 1745,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 2578,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 2006,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 2546,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 2046,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 1113,
+          "status": "text_unverified",
+          "imageObjects": 0,
+          "ocrCompleted": true,
+          "ocrChars": 817,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "b8c39200233f5794",
+      "name": "英文單元25-單字題目.pdf",
+      "relative": "考卷\\英文單元25-單字題目.pdf",
+      "category": "考卷",
+      "bytes": 187587,
+      "sha256": "b8c39200233f57946417475327f0343ccdaf57c953e92f8b69b1949142198a5c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 373,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 61,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 1662,
+          "status": "text_unverified",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 697,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "d9b270f43132be46",
+      "name": "英文單元25-練習卷庭榛作答.pdf",
+      "relative": "考卷\\英文單元25-練習卷庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 5309112,
+      "sha256": "d9b270f43132be46a3415ed2a23333bbb06814c9093c8b20aa673150f51745b7",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2047,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1814,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 43,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 726,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "ec24dc709604e4ec",
+      "name": "英文單元25周考卷-庭榛作答.pdf",
+      "relative": "考卷\\英文單元25周考卷-庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 15485085,
+      "sha256": "ec24dc709604e4ec54d5bab237bf38f6ee33a112738634b4c9000de85879f854",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1359,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1502,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1497,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1081,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1041,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1169,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1428,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "94e07308dbfdcaba",
+      "name": "英文單元25回家作業.pdf",
+      "relative": "考卷\\英文單元25回家作業.pdf",
+      "category": "考卷",
+      "bytes": 18491182,
+      "sha256": "94e07308dbfdcabab0e16bb39121b4a319f05b7b8901a909f7da5730b4760d15",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 915,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1572,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 503,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 914,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 721,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 655,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 795,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 251,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 524,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 822,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "9eee64621de9e76b",
+      "name": "英文單元26文法複測卷-庭榛作答.pdf",
+      "relative": "考卷\\英文單元26文法複測卷-庭榛作答.pdf",
+      "category": "考卷",
+      "bytes": 2633904,
+      "sha256": "9eee64621de9e76b77d2e188d2cf40ea3599dde600846b1bfccc135b7116c5a3",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2096,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1119,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "f67521b274c6d7e0",
+      "name": "英文單元27週考卷-庭榛作答+批改.pdf",
+      "relative": "考卷\\英文單元27週考卷-庭榛作答+批改.pdf",
+      "category": "考卷",
+      "bytes": 5984683,
+      "sha256": "f67521b274c6d7e09ce617ce3845144431a9f653a7a21c61aad2b705165c4a64",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1566,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1863,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1962,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2480,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "b9930c348fadfb9d",
+      "name": "英文單元28.29練習卷.pdf",
+      "relative": "考卷\\英文單元28.29練習卷.pdf",
+      "category": "考卷",
+      "bytes": 4538290,
+      "sha256": "b9930c348fadfb9d6a7e6e085c6c4d79fa0169b17ca73fdb59ead5b2ffb88e8b",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2676,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1727,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1581,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1313,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "4f523eb6a71fa354",
+      "name": "英文單元28作業.pdf",
+      "relative": "考卷\\英文單元28作業.pdf",
+      "category": "考卷",
+      "bytes": 13818428,
+      "sha256": "4f523eb6a71fa354417f5d2ab1821b3e4da717fbbb4182590d129f525fd6133a",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1002,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 817,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 822,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 764,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 674,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 894,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 983,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 306,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "914249fe09c75467",
+      "name": "英文單元28周考卷-作答及批改.pdf",
+      "relative": "考卷\\英文單元28周考卷-作答及批改.pdf",
+      "category": "考卷",
+      "bytes": 10170216,
+      "sha256": "914249fe09c75467bb764cf8357edc05a2147b4223dc31a6ac7c4b0fed3e8710",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1381,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1415,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1459,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1183,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1452,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1162,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1319,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "eb4872f2971fa51e",
+      "name": "英文單元28練習卷作答.pdf",
+      "relative": "考卷\\英文單元28練習卷作答.pdf",
+      "category": "考卷",
+      "bytes": 5065696,
+      "sha256": "eb4872f2971fa51e7295cf4b60bb32319b70112f1c87ecbd78d7481f087afb99",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2078,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1866,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 173,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 801,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "22938466a6c59b6e",
+      "name": "英文單元29周考卷.pdf",
+      "relative": "考卷\\英文單元29周考卷.pdf",
+      "category": "考卷",
+      "bytes": 9205702,
+      "sha256": "22938466a6c59b6edc75aed83874c414a78b3bf9934a6f981f7ba9ff24502dd6",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1248,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1280,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1416,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1572,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1491,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1521,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 602,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 370,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "f9b628436f9ed58f",
+      "name": "英文單元29回家作業-作答及批改.pdf",
+      "relative": "考卷\\英文單元29回家作業-作答及批改.pdf",
+      "category": "考卷",
+      "bytes": 6291536,
+      "sha256": "f9b628436f9ed58fbb0b74977f900ea1accd15e12df1cd94349302635413c6a4",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 986,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 843,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 823,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1032,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 623,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "473bf4cb47f9d96b",
+      "name": "英文單元29練習卷作答.pdf",
+      "relative": "考卷\\英文單元29練習卷作答.pdf",
+      "category": "考卷",
+      "bytes": 5364442,
+      "sha256": "473bf4cb47f9d96bc8a962b941be93d0ff67bfb306362f70b1d6aba6177442df",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1841,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1798,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 144,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 988,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "2e56cda5cee9452f",
+      "name": "英文單元30回家作業.pdf",
+      "relative": "考卷\\英文單元30回家作業.pdf",
+      "category": "考卷",
+      "bytes": 8544312,
+      "sha256": "2e56cda5cee9452f9464538051ee854ea8130a0c6921f449413c31247b3a9a0c",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 910,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1182,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1070,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 764,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1018,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1467,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1035,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1362,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "1080a34575f7afcd",
+      "name": "英文單元30練習卷.pdf",
+      "relative": "考卷\\英文單元30練習卷.pdf",
+      "category": "考卷",
+      "bytes": 2332839,
+      "sha256": "1080a34575f7afcdd987cf7960e9bd054cc72ae2270e992f529ffc5da750c460",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 2148,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 2078,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "02a0d281ef45fcbe",
+      "name": "英文單元30週考卷.pdf",
+      "relative": "考卷\\英文單元30週考卷.pdf",
+      "category": "考卷",
+      "bytes": 5674723,
+      "sha256": "02a0d281ef45fcbe4902c05c02d93022e287dacc987c99b4a9c85810b375daec",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1482,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1262,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1136,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 873,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 1233,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "reviewedUnit": "30",
+          "reviewedAt": "2026-11-16",
+          "ocrCompleted": true,
+          "ocrChars": 978,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "b7a58c42de8663e6",
+      "name": "英文第一次模擬考-題目.pdf",
+      "relative": "考卷\\英文第一次模擬考-題目.pdf",
+      "category": "考卷",
+      "bytes": 20226927,
+      "sha256": "b7a58c42de8663e6f0f88256234c4c61886da6a6cce2fe9cedfa7db1dc65d4b5",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1433,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 844,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1059,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1051,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1751,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 6,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1973,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 7,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1287,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 8,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1477,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 9,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 2391,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 10,
+          "chars": 0,
+          "status": "needs_ocr",
+          "imageObjects": 1,
+          "ocrCompleted": true,
+          "ocrChars": 1161,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "b96c545cf4e0020c",
+      "name": "英文單元31單字.pdf",
+      "relative": "單字&例句\\英文單元31單字.pdf",
+      "category": "單字&例句",
+      "bytes": 5047533,
+      "sha256": "b96c545cf4e0020c2681a5597bb61069397a47b8a62a7167566a5f893291612b",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 643,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 678,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 652,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": "31",
+          "ocrChars": 685,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ]
+    },
+    {
+      "id": "601852514ed7c72c",
+      "name": "1116英文單元30複測卷.pdf",
+      "relative": "考卷\\1116英文單元30複測卷.pdf",
+      "category": "考卷",
+      "bytes": 5478149,
+      "sha256": "601852514ed7c72cce2c1bdb0e82a19de9de0e6fcb39e1e0ab3c674e3d13d7c0",
+      "pages": [
+        {
+          "page": 1,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": null,
+          "ocrChars": 1691,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 2,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": null,
+          "ocrChars": 1584,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 3,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": null,
+          "ocrChars": 281,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 4,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": null,
+          "ocrChars": 1818,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        },
+        {
+          "page": 5,
+          "chars": 0,
+          "status": "needs_ocr",
+          "ocrCompleted": true,
+          "reviewedUnit": null,
+          "ocrChars": 1694,
+          "ocrReview": "影像辨識草稿，待核對",
+          "ocrLowText": false
+        }
+      ]
+    }
+  ],
+  "updated": "2026-11-16",
+  "ocrBatch20261117": {
+    "pdfs": 64,
+    "pages": 626,
+    "reused": 110,
+    "newOCR": 516,
+    "lowTextPages": 62,
+    "ocrMissing": 0,
+    "legacyDoc": "5339字已抽取；圖表版面待核對",
+    "note": "OCR完成不等於全卷答案核定；低文字頁含封面／分隔頁／空白與待救援影像"
+  }
+}

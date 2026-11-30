@@ -1,0 +1,18 @@
+.grammar-helper{--helper-ink:#284a3b;color:var(--helper-ink);background:#fffdf6;border:2px solid #a68b51!important;border-radius:22px;padding:clamp(18px,4vw,30px);max-width:860px;margin:24px auto;font-size:17px;line-height:1.8;overflow-wrap:anywhere;box-shadow:0 12px 30px #284a3b0c}
+.grammar-helper-heading{display:flex;align-items:center;gap:18px;border-bottom:1px solid #d7ddcf;padding-bottom:18px}.grammar-helper-heading h2{margin:2px 0;font-size:25px;color:#284a3b}.grammar-helper-heading p{margin:0}.grammar-helper-avatar{width:78px;height:78px;flex:0 0 78px}.grammar-helper-eyebrow{font-size:13px;font-weight:700;color:#52694e;letter-spacing:.04em}.grammar-helper-steps{counter-reset:helper-step;list-style:none;padding:0;margin:20px 0}.grammar-helper-steps li{counter-increment:helper-step;position:relative;padding:0 0 12px 45px}.grammar-helper-steps li:before{content:counter(helper-step);position:absolute;left:0;top:0;background:#e6eee0;border:1px solid #c5d2bc;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-weight:700}.grammar-helper h3{font-size:17px;margin:0 0 5px;color:#284a3b}.grammar-helper p{margin:5px 0 12px}.grammar-helper-sentence{font-family:Georgia,'Noto Serif TC',serif;background:#f0f4e9;border-left:3px solid #7b966a;padding:12px 16px;color:#213e2d;font-size:19px}.grammar-helper-detail{border-top:1px solid #d7ddcf;padding:8px 0}.grammar-helper-detail summary{cursor:pointer;min-height:44px;padding:8px 2px;font-weight:700}.grammar-helper-detail summary:focus-visible{outline:3px solid #315c45;outline-offset:3px;border-radius:5px}.grammar-helper-footer{font-size:14px;color:#526148;background:#f4f0e3;padding:12px 14px;border-radius:10px;margin-top:14px!important}
+@media(max-width:480px){.grammar-helper{font-size:17px;padding:17px;border-radius:17px}.grammar-helper-avatar{width:48px;height:48px;flex-basis:48px}.grammar-helper-heading{gap:12px}.grammar-helper-heading h2{font-size:22px}.grammar-helper-eyebrow{font-size:12px}.grammar-helper-steps li{padding-left:39px}.grammar-helper-sentence{font-size:18px;padding:10px}.grammar-helper-steps li:before{width:27px;height:27px}}
+@media(prefers-reduced-motion:reduce){.grammar-helper *{animation:none!important;transition:none!important}}
+/* While detailed feedback is visible, keep the wallet in normal document flow.
+   This also prevents sticky bars from being composited over long screenshots. */
+body:has(.grammar-helper) #walletBalance{position:static!important;top:auto!important;z-index:auto!important}
+
+.grammar-helper-memory {
+  margin: 1rem 0;
+  padding: .85rem 1rem;
+  border-inline-start: 4px solid #607d56;
+  border-radius: .5rem;
+  background: #eef3e6;
+  color: #233d2f;
+}
+.grammar-helper-memory .grammar-helper-memory-line { font-size: 1.12rem; font-weight: 700; }
+.grammar-helper-memory .grammar-helper-memory-example { margin-bottom: 0; }
