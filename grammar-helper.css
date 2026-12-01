@@ -16,3 +16,14 @@ body:has(.grammar-helper) #walletBalance{position:static!important;top:auto!impo
 }
 .grammar-helper-memory .grammar-helper-memory-line { font-size: 1.12rem; font-weight: 700; }
 .grammar-helper-memory .grammar-helper-memory-example { margin-bottom: 0; }
+
+/* 2026-12-01 老師口語說明＋口訣 */
+.teacher-voice h3 { margin: 0 0 .4rem; }
+.teacher-voice .teacher-voice-talk { line-height: 1.85; }
+.teacher-voice .teacher-voice-chant { background: #fff7dd; border: 1px dashed #a68b51; border-radius: .5rem; padding: .55rem .75rem; }
+.teacher-voice .teacher-voice-steps { margin: .4rem 0 .6rem 1.2rem; padding: 0; }
+.teacher-voice .teacher-voice-steps li { margin: .15rem 0; }
+.teacher-voice .teacher-voice-good { font-family: Georgia, 'Noto Serif TC', serif; }
+.teacher-voice .teacher-voice-good b { color: #2f6b3c; font-family: inherit; }
+.teacher-voice .teacher-voice-bad { color: #7a3b2e; margin-bottom: 0; }
+.listen-actions { margin: .6rem 0 1rem; }
