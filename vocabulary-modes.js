@@ -88,7 +88,8 @@ function vocabularyQuestion({w, mode}, optionsPool) {
   const en = mode === 'en', cloze = mode === 'cloze', answer = en ? w[1] : w[0];
   const example = cloze ? wordClozeExamples().get(wordKey(w[0])) : null;
   const label = {en:'英翻中', zh:'中翻英', cloze:'例句填空', spell:'英文拼字'}[mode];
-  const stem = example ? example.stem + '（詞義：' + example.gloss + '）' : en ? w[0] : w[1];
+  // 2026-12-01 家長決定：例句題不再附中文詞義提示，詞義只在作答後的解說出現。
+  const stem = example ? example.stem : en ? w[0] : w[1];
   const choices = mode === 'spell' ? null : shuffled([answer, ...wordChoiceOptions(w, optionsPool, mode)]);
   // A word without an independent choice can still be shown in the word list.
   if (choices && choices.length < 2) return null;
