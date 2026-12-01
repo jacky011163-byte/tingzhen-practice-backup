@@ -1,0 +1,900 @@
+'use strict';
+
+const POOL_QUOTAS = {
+  grammarReview:25, grammarNewUnit:15, words:20, '四季時間詞回測':8, '易混字音回測':8,
+  '文言強化':10, '字形改錯':8, '成語':8, '一般混合':4, '一般補足':4,
+};
+const POOL_KINDS = ['英文閱讀','白話','文言'];
+const POOL_DAY = /^\d{4}-\d{2}-\d{2}$/;
+const POOL_MUTABLE = ['priority','earliestDate','latestDate','tier','requires'];
+const poolDay = key => String(key || '').slice(0,10);
+const poolOrdinal = key => Number(String(key).match(/-r(\d+)$/)?.[1] || 0);
+const poolTime = time => Number.isFinite(Date.parse(time));
+const poolDate = day => typeof day==='string' && POOL_DAY.test(day) && poolTime(day) && new Date(day).toISOString().slice(0,10)===day;
+const poolOffset = (day, n) => new Date(Date.parse(day)+n*86400000).toISOString().slice(0,10);
+const poolTaipei = new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});
+const poolActualDay = (row, fallback) => poolTime(row.time)?poolTaipei.format(new Date(row.time)):poolDay(row.day||fallback);
+const poolText = value => typeof value==='string' && value.trim().length>0;
+const poolList = value => Array.isArray(value) && value.every(poolText);
+const poolSource = value => poolText(value?.kind) && poolText(value.ref);
+const poolItems = pool => pool ? [...pool.english.grammar,...pool.english.words,...pool.english.readings,
+  ...pool.chinese.language,...pool.chinese.passages] : [];
+const poolRounds = () => initCampaign().poolRounds || {};
+const poolRound = key => poolRounds()[key];
+
+function poolBank(subject, id) {
+  if (subject==='chinese') return reviewedChinesePool().get(id);
+  return EXAM_QUESTIONS.find(q=>q.id===id) || [...u30byId.values()].find(q=>q.id===id);
+}
+
+function poolEntryKind(item) {
+  if (POOL_KINDS.includes(item.kind)) return item.kind;
+  if (item.word !== undefined) return 'words';
+  return item.slotCategory;
+}
+
+function poolEntryError(item) {
+  if (!item || !/^(en|cn)-[a-z0-9][a-z0-9:_-]{0,110}$/i.test(item.itemId || '') ||
+      ![1,2,3].includes(item.tier) || ![1,2,3,4,5].includes(item.priority) ||
+      !poolDate(item.earliestDate) || (item.latestDate!=null && (!poolDate(item.latestDate)||item.latestDate<item.earliestDate)) ||
+      !poolSource(item.source) || !poolText(item.variantGroup) || !poolDate(item.verify?.claude) ||
+      (item.verify.gpt!==null && !poolDate(item.verify.gpt))) return '題目識別、來源、日期或核對欄位無效';
+  const kind = poolEntryKind(item);
+  const english = ['grammarReview','grammarNewUnit','words','英文閱讀'].includes(kind);
+  if (!item.itemId.startsWith(english?'en-':'cn-') ||
+      (kind!=='words' && item.subject!==(english?'english':'chinese'))) return '科別與題目類別不符';
+  for (const key of ['variantOf','noSameRoundWith','noSameDayWith']) {
+    if ((item[key]!==undefined && !poolList(item[key])) || item[key]?.some(v=>v===item.itemId||v===item.variantGroup)) return '換句或互斥設定無效';
+  }
+  if (POOL_KINDS.includes(kind)) {
+    const questions = item.questions;
+    if (!poolText(item.title)||!poolText(item.text)||!poolList(item.readingFocus)||!item.readingFocus.length ||
+        !poolText(item.level?.length)||!poolText(item.level?.genre) ||
+        !Array.isArray(questions)||questions.length!==5||new Set(questions.map(q=>q?.stem)).size!==5 ||
+        questions.some(q=>!poolText(q?.stem)||!poolText(q.skill)||!poolText(q.explain)||!poolText(q.subSkill)||
+          !poolText(q.evidenceLine)||!item.text.replace(/\s+/g,' ').includes(q.evidenceLine.replace(/\s+/g,' ').trim())||
+          !poolList(q.options)||q.options.length!==4||new Set(q.options.map(v=>v.trim())).size!==4||
+          !Number.isInteger(q.answer)||q.answer<0||q.answer>3) ||
+        questions.filter(q=>item.readingFocus.includes(q.subSkill)).length<2 ||
+        (english&&!validReviewedReading(item))) return '閱讀題、原文依據或弱點分配不符';
+    return '';
+  }
+  if (kind==='words') return /^[a-z][a-z' -]{0,59}$/.test(wordKey(item.word)) && poolText(item.mode) ? '' : '單字格式有誤';
+  if (!Object.hasOwn(POOL_QUOTAS,kind)||kind==='一般補足'||!poolText(item.family)||!poolText(item.skill)||
+      !poolText(item.concept)||!poolList(item.variantOf)||!poolList(item.noSameRoundWith)||
+      !poolList(item.noSameDayWith)||!['原題','改編','自編'].includes(item.origin)||
+      !['first_independent','cross_day_retest','extension'].includes(item.evidenceGoal) ||
+      ![null,3,7].includes(item.reviewWindow) ||
+      (item.requires!==null && (!poolText(item.requires?.family)||item.requires?.evidence!=='cross_day_independent'||
+        !Number.isInteger(item.requires?.min)||item.requires.min<1))) return '語文題考點或證據設定有誤';
+  if (item.bankRef) return poolBank(item.subject,item.bankRef)?'':'題庫引用不存在';
+  return poolText(item.stem)&&poolList(item.options)&&(item.options.length===4||english&&item.options.length===3)&&
+    new Set(item.options.map(x=>x.trim())).size===item.options.length&&item.options.includes(item.answer)&&
+    poolList(item.acceptable)&&item.acceptable.length===1&&item.acceptable[0]===item.answer&&poolText(item.explain)&&
+    poolText(item.helper?.rule)&&poolText(item.helper?.example) ? '' : '題幹、選項、答案或小幫手有誤';
+}
+
+function poolShapeError(pool) {
+  if (pool?.format!=='tz-pool'||pool.version!==1||!poolText(pool.poolId)||!poolText(pool.handoffId)||
+      !Number.isInteger(pool.revision)||pool.revision<1||pool.basedOnRevision!==pool.revision-1||
+      !poolTime(pool.reviewedThrough)||!/^[a-f0-9]{64}$/i.test(pool.sourceSha256||'')||
+      !poolDate(pool.coverage?.from)||!poolDate(pool.coverage?.through)||pool.coverage.through<pool.coverage.from||
+      ![1,2,3].includes(pool.coverage.expectedRoundsPerDay)||
+      pool.rules?.english?.grammarPoolMaxPerRound!==25||pool.rules?.english?.grammarNewUnitFromPool!==15||
+      pool.rules?.english?.focusWordsPerRound!==20||pool.rules?.chinese?.dailySize!==60||
+      ![pool.english?.grammar,pool.english?.words,pool.english?.readings,pool.chinese?.language,pool.chinese?.passages,pool.retired]
+        .every(Array.isArray)) return '題目池格式、涵蓋日期或題量設定不符';
+  const items=poolItems(pool);
+  for (const item of items) {
+    const error=poolEntryError(item);
+    if(error) return (item?.itemId||'題目')+'：'+error;
+  }
+  const ids = new Map(items.map(item=>[item.itemId,item]));
+  if (ids.size!==items.length || new Set(pool.retired.map(r=>r?.itemId)).size!==pool.retired.length ||
+      pool.retired.some(r=>!ids.has(r?.itemId)||!poolText(r.reason))) return '題目 ID 或退休清單無效';
+  if (pool.requeued && (Array.isArray(pool.requeued)||typeof pool.requeued!=='object'||
+      Object.entries(pool.requeued).some(([id,rev])=>!ids.has(id)||!Number.isInteger(rev)||rev<1||rev>pool.revision))) {
+    return '重新排入的題目或版次不符';
+  }
+  if (pool.english.grammar.some(q=>!['grammarReview','grammarNewUnit'].includes(q.slotCategory)) ||
+      pool.english.words.some(q=>poolEntryKind(q)!=='words') || pool.english.readings.some(q=>q.kind!=='英文閱讀') ||
+      pool.chinese.language.some(q=>q.subject!=='chinese'||POOL_KINDS.includes(poolEntryKind(q))) ||
+      pool.chinese.passages.some(q=>!['白話','文言'].includes(q.kind))) return '有題目放在錯誤的題庫分類';
+  for (const item of items) {
+    if (item.variantOf?.some(id=>ids.has(id)?ids.get(id).variantGroup!==item.variantGroup:
+      !poolBank(item.subject,id)&&!(item.source.kind==='考卷'&&/^paper:[\w:-]+$/.test(id)))) return item.itemId+'：原題對應不符';
+    if (item.noSameRoundWith?.some(id=>ids.get(id)?.variantGroup===item.variantGroup)) return item.itemId+'：同換句組重複指定互斥';
+  }
+  return '';
+}
+
+function poolMerge(patch, previous, day=date()) {
+  if (patch?.format!=='tz-pool-patch'||!poolText(patch.poolId)||patch.basedOnRevision!==(previous?.revision||0)||
+      previous&&previous.poolId!==patch.poolId||![patch.add,patch.update,patch.retire,patch.conflicts].every(Array.isArray)||
+      patch.conflicts.length||!poolDate(patch.coverageThrough)) throw Error('補丁版本或格式不符');
+  const pool = previous ? structuredClone(previous) : {
+    format:'tz-pool',version:1,poolId:patch.poolId,revision:0,
+    coverage:{from:patch.coverageFrom||day,expectedRoundsPerDay:3},
+    rules:{english:{grammarPoolMaxPerRound:25,grammarNewUnitFromPool:15,focusWordsPerRound:20},chinese:{dailySize:60}},
+    english:{grammar:[],words:[],readings:[]},chinese:{language:[],passages:[]},retired:[],notes:[],
+  };
+  const map = new Map(poolItems(pool).map(q=>[q.itemId,q]));
+  for (const edit of patch.update) {
+    const q = map.get(edit?.itemId);
+    if (!q||Object.keys(edit).some(k=>!['itemId','reason',...POOL_MUTABLE].includes(k))) throw Error('補丁不可覆寫正式題目');
+    if (edit.earliestDate && edit.earliestDate !== q.earliestDate) (pool.requeued||={})[q.itemId]=patch.basedOnRevision+1;
+    for (const key of POOL_MUTABLE) if (Object.hasOwn(edit,key)) q[key]=edit[key];
+  }
+  for (const item of patch.add) {
+    const error=poolEntryError(item);
+    if (error||map.has(item.itemId)) throw Error(error||'新增 ID 已經存在');
+    const kind=poolEntryKind(item);
+    const target=kind==='words'?pool.english.words:kind==='英文閱讀'?pool.english.readings:
+      POOL_KINDS.includes(kind)?pool.chinese.passages:item.subject==='chinese'?pool.chinese.language:pool.english.grammar;
+    target.push(structuredClone(item));
+    map.set(item.itemId,item);
+  }
+  pool.retired.push(...patch.retire);
+  pool.coverage.through=patch.coverageThrough;
+  pool.basedOnRevision=patch.basedOnRevision;
+  pool.revision=patch.basedOnRevision+1;
+  for (const key of ['handoffId','reviewedThrough','sourceSha256','readingFocus']) {
+    if (Object.hasOwn(patch,key)) pool[key]=structuredClone(patch[key]);
+  }
+  const error=poolShapeError(pool);
+  if (error) throw Error(error);
+  return pool;
+}
+
+function poolImportError(next) {
+  const current=S.practicePool;
+  const error=poolShapeError(next);
+  if (error) return error;
+  if (next.basedOnRevision!==(current?.revision||0)||current&&next.poolId!==current.poolId) return '題目池版本不符';
+  if (Date.parse(next.reviewedThrough)<latestReviewedActivity()) return '已有更新的作答，請重新匯出';
+  if (current) {
+    const items=new Map(poolItems(next).map(q=>[q.itemId,q]));
+    const locked=q=>Object.fromEntries(Object.entries(q).filter(([key])=>!POOL_MUTABLE.includes(key)).sort(([a],[b])=>a.localeCompare(b)));
+    if (poolItems(current).some(q=>!items.has(q.itemId)||JSON.stringify(locked(q))!==JSON.stringify(locked(items.get(q.itemId))))) return '既有題目須保留；改題請另建 ID';
+    if (current.retired.some(q=>!next.retired.some(r=>r.itemId===q.itemId))) return '退休題目須保留';
+  }
+  return '';
+}
+
+function applyPracticePool(payload) {
+  try {
+    const next=payload?.format==='tz-pool-patch'?poolMerge(payload,S.practicePool):payload;
+    const error=poolImportError(next);
+    if (error) return error;
+    S.practicePool=structuredClone(next);
+    save();
+    return '';
+  } catch(error) { return String(error.message); }
+}
+
+const poolGrammarFamilies=new Map();
+function poolGrammarFamily(q) {
+  if(q[8]?.pool?.family) return q[8].pool.family;
+  const key=q[4]+'\n'+q[0];
+  if(!poolGrammarFamilies.has(key)) poolGrammarFamilies.set(key,policyGrammarKey(q)||grammarEvidenceSkill(q)||q[4]);
+  return poolGrammarFamilies.get(key);
+}
+function poolQuestionRef(q, kind) {
+  const m = (Array.isArray(q)?q[8]?.pool:q?.pool) || {};
+  if (Array.isArray(q)) {
+    const word=kind==='words'?wordKey(q[4]):null;
+    return {...m,id:word?'word:'+word+':'+q[5]:q[4],word,family:word?'word:'+word:poolGrammarFamily(q),kind};
+  }
+  return {...m,id:q.id,family:q.subSkill?kind+':'+q.subSkill:m.family||cn40Family(q),kind,reviewWindow:q.cn60ReviewWindow};
+}
+function poolNormalize(text) {
+  return String(text||'').replace(/<[^>]*>/g,' ').replace(/&(?:nbsp|amp|quot|lt|gt|#39);/g,' ')
+    .normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+}
+
+function poolHistory() {
+  const c=initCampaign();
+  const sessions=new Map([...allReportSessions(),...Object.values(progressStore()),...(S.active?[S.active]:[])].map(a=>[a.id,a]));
+  const englishReadings=new Map([...c.readings,...(c.reading?[c.reading]:[])].map(r=>[r.id,r]));
+  const runs=cn40Runs();
+  const evidence=[];
+  function push(run,row,ref) {
+    if(!ref?.id) return;
+    evidence.push({...ref,day:poolActualDay(row,run.date),round:row.roundKey||run.mission||null,
+      class:row.evidenceClass,help:row.help,correct:row.correct,independent:row.independent,
+      exposure:row.teachingExposure||row.lookupExposure,attempt:row.attempt??1,time:row.time});
+  }
+  for(const a of sessions.values()) {
+    const qs=questions(a);
+    for(const row of a.rows || []) if(qs[row.q]) push(a,row,poolQuestionRef(qs[row.q],a.zone===1?'words':'grammar'));
+  }
+  for(const r of englishReadings.values()) for(const row of r.rows) {
+    const q=r.data.q[row.q];
+    push(r,row,{...r.pool,id:q.id||r.data.id+':'+row.q,family:'英文閱讀:'+(row.subSkill||q.subSkill||q.tag),kind:'英文閱讀'});
+  }
+  for(const r of runs) for(const row of r.rows||[]) {
+    const q=r.questions[row.q];
+    if(q) push(r,row,poolQuestionRef(q,q.passageId?(q.dailyCategory==='文言閱讀'?'文言':'白話'):'language'));
+  }
+  return {evidence,englishReadings,sessions,runs};
+}
+
+function poolDescriptor(item,pool) {
+  return {poolId:pool.poolId,poolRevision:pool.revision,poolItemId:item.itemId,tier:item.tier,
+    variantGroup:item.variantGroup,evidenceGoal:item.evidenceGoal||null,family:item.family||null,
+    bankRef:item.bankRef||null, noSameRoundWith:item.noSameRoundWith||[], noSameDayWith:item.noSameDayWith||[],
+    variantOf:item.variantOf||[]};
+}
+
+function poolSelector(pool, day, key, history=poolHistory()) {
+  const items=poolItems(pool);
+  const related=new Map();
+  for(const item of items) for(const id of [item.itemId,item.bankRef,item.word&&wordKey(item.word),...(item.variantOf||[])].filter(Boolean)) {
+    if(!related.has(id)) related.set(id,new Set());
+    related.get(id).add(item.variantGroup);
+  }
+  const groups=ref=>new Set([ref.variantGroup,...(related.get(ref.id)||[]),...(related.get(ref.poolItemId)||[]),
+    ...(related.get(ref.word)||[])].filter(Boolean));
+  const identities=ref=>new Set([ref.id,ref.poolItemId,ref.bankRef,...groups(ref)].filter(Boolean));
+  const retired=new Set(pool?.retired.map(r=>r.itemId)||[]);
+  const today = [...history.evidence.filter(r=>r.day===day&&r.round!==key)];
+  for(const [round, value] of Object.entries(poolRounds())) {
+    if(round!==key&&poolDay(round)===day) today.push(...poolSnapshotRefs(value));
+  }
+  const selected=[];
+  function conflicts(a,b,within) {
+    const ai=identities(a),bi=identities(b);
+    const forA=within?[...(a.noSameRoundWith||[]),...(a.noSameDayWith||[])]:a.noSameDayWith||[];
+    const forB=within?[...(b.noSameRoundWith||[]),...(b.noSameDayWith||[])]:b.noSameDayWith||[];
+    return a.id&&a.id===b.id||[...groups(a)].some(g=>groups(b).has(g))||
+      forA.some(id=>bi.has(id))||forB.some(id=>ai.has(id))||
+      within&&a.family&&a.family===b.family;
+  }
+  function eligible(item) {
+    if (!poolDate(item.verify?.gpt)||retired.has(item.itemId)||day<item.earliestDate||item.latestDate&&day>item.latestDate) return false;
+    const ref={...poolDescriptor(item,pool),id:item.itemId};
+    if(today.some(r=>conflicts(ref,r,false))||selected.some(r=>conflicts(ref,r,true))) return false;
+    if(item.requires) {
+      const rows=history.evidence.filter(r=>r.family===item.requires.family&&r.day<day&&r.correct&&r.attempt===1&&
+        r.help==='none'&&!r.exposure&&r.class==='跨天回測');
+      if(new Set(rows.map(r=>r.day)).size<item.requires.min) return false;
+    }
+    if(item.reviewWindow) {
+      const rows=history.evidence.filter(r=>r.family===item.family&&r.attempt===1)
+        .map(r=>({...r,question:{cn60ReviewWindow:r.reviewWindow}}));
+      if(rows.some(r=>r.correct===false)&&cn60ReviewWindow(rows,day)!==item.reviewWindow) return false;
+    }
+    const evidenceClass=item.evidenceGoal==='cross_day_retest'?['跨天回測']:
+      item.evidenceGoal==='first_independent'?['首次獨立']:['首次獨立','跨天回測'];
+    return !history.evidence.some(r=>r.poolItemId===item.itemId&&r.poolRevision>=(pool.requeued?.[item.itemId]||1)&&
+      r.correct&&evidenceClass.includes(r.class));
+  }
+  function order(list) {
+    const last = item=>history.evidence.findLast(r=>r.family===item.family)?.day||'';
+    const wrong = item=>history.evidence.filter(r=>r.family===item.family&&r.correct===false&&r.day>=poolOffset(day,-7)).length;
+    return list.slice().sort((a,b)=>a.tier-b.tier||
+      (a.tier===1?a.earliestDate.localeCompare(b.earliestDate):0)||
+      (a.tier===3?Number(!!a.requires)-Number(!!b.requires):0)||a.priority-b.priority||
+      (a.tier===2?wrong(b)-wrong(a):0)||last(a).localeCompare(last(b))||a.itemId.localeCompare(b.itemId));
+  }
+  return {day,history,today,selected,eligible,order,conflicts,groups, add(ref){selected.push(ref);}};
+}
+
+function poolSnapshotRefs(round) {
+  return [
+    ...(round.grammar||[]).map(q=>poolQuestionRef(q,'grammar')),
+    ...(round.words||[]).map(q=>poolQuestionRef(q,'words')),
+    ...(round.chinese||[]).filter(q=>!q.passageId).map(q=>poolQuestionRef(q,'language')),
+    ...Object.values(round.passages||{}).filter(Boolean).map(p=>({...p.pool,id:p.id})),
+  ];
+}
+
+
+function poolAvailableReading(kind, selector, pool) {
+  const {englishReadings,sessions,runs,evidence}=selector.history;
+  const seen=new Set(), texts=new Set(), titles=new Set(), lastRead=new Map();
+  function mark(id,text,title,day) {
+    const keys=[id&&'id:'+id,text&&'text:'+poolNormalize(text),title&&'title:'+poolNormalize(title)].filter(Boolean);
+    if(id) seen.add(id);
+    if(text) texts.add(poolNormalize(text));
+    if(title) titles.add(poolNormalize(title));
+    if(poolDate(day)) for(const k of keys) if(!(lastRead.get(k)>=day)) lastRead.set(k,day);
+  }
+  const readOn=p=>[p.edition||p.id,p.id].filter(Boolean).map(id=>lastRead.get('id:'+id))
+    .concat(lastRead.get('text:'+poolNormalize(p.text)),lastRead.get('title:'+poolNormalize(p.title))).filter(Boolean).sort().at(-1)||'';
+  const readingKind=kind==='英文閱讀'?'英文閱讀':kind+'閱讀';
+  if(kind==='英文閱讀') {
+    for(const r of englishReadings.values()) {
+      const id=r.data.editionOf||r.data.id.replace(/^exam-daily:/,'');
+      const raw=EXAM_READINGS.find(x=>x.id===id||x.editionOf===id);
+      mark(id,r.reviewedSource?.text||raw?.text,r.data.title,r.date||poolDay(r.mission));
+    }
+    for(const a of sessions.values()) if(a.examReadingId) {
+      const p=EXAM_READINGS.find(x=>x.id===a.examReadingId)||GATE_READING_PACK.readings.find(x=>x.id===a.examReadingId);
+      mark(p?.editionOf||a.examReadingId,p?.text||a.examReadingText,p?.title||a.lessonTitle,a.date);
+    }
+  } else {
+    for(const r of runs) for(const q of r.questions || []) {
+      if(q.passageId && (!q.dailyCategory||q.dailyCategory===readingKind)) {
+        const answered=(r.rows||[]).some(row=>r.questions[row.q]?.passageId===q.passageId);
+        if(answered) mark(q.passageId,q.passageText,q.passageTitle,poolActualDay((r.rows||[]).find(row=>r.questions[row.q]?.passageId===q.passageId)||{},r.date));
+        else mark(q.passageId,q.passageText,q.passageTitle,r.date);
+      }
+    }
+  }
+  for(const round of Object.values(poolRounds())) {
+    const p=round.passages?.[kind];
+    if(p) mark(p.edition||p.id,p.text,p.title,round.day);
+  }
+  const fresh=p=>!seen.has(p.edition||p.id)&&!texts.has(poolNormalize(p.text))&&!titles.has(poolNormalize(p.title));
+  const weak=pool?.readingFocus?.[kind==='英文閱讀'?'english':kind]||[];
+  const recent=evidence.filter(e=>e.kind===kind&&e.correct===false).sort((a,b)=>String(b.time).localeCompare(String(a.time)));
+  const latest=new Set([...weak,...recent.filter(e=>e.day===recent[0]?.day).map(e=>e.family.split(':').at(-1))]);
+  const score=focus=>(focus||[]).filter(s=>latest.has(s)).length;
+  const active=poolItems(pool).filter(p=>p.kind===kind&&selector.eligible(p))
+    .map(p=>({...p,id:p.itemId,pool:poolDescriptor(p,pool)})).filter(fresh)
+    .sort((a,b)=>a.tier-b.tier||a.priority-b.priority||score(b.readingFocus)-score(a.readingFocus)||a.id.localeCompare(b.id));
+  const fallback=kind==='英文閱讀'?
+    [...EXAM_READINGS.filter(p=>p.dailyQ?.length===5).map(p=>({id:p.id,edition:p.editionOf,title:p.title,text:p.text,raw:p,
+      focus:p.dailyQ.map(q=>q.subSkill||q.tag)})),
+    ...EN_SOURCE_READINGS.filter(p=>p.q?.length===5).map(p=>({id:p.id,title:p.title,raw:p,external:true,focus:[]}))]:
+    cn60Passages.filter(p=>p.kind===kind).map(p=>({...p,focus:p.items.map(row=>row[0])}));
+  const uniqueActive=new Map();
+  for(const p of active) if(!uniqueActive.has(poolNormalize(p.text))) uniqueActive.set(poolNormalize(p.text),p);
+  const unique=new Map();
+  for(const p of fallback.filter(fresh).sort((a,b)=>score(b.focus)-score(a.focus))) {
+    if(!unique.has(p.edition||p.id)) unique.set(p.edition||p.id,p);
+  }
+  const activeText=new Set(active.map(p=>poolNormalize(p.text)));
+  // 已讀再練：沒有新文章時，改出「最久以前讀過」的篇章（今天讀過的不出），並標記已讀再練。
+  const day=selector.day||date();
+  const retired=new Set(pool?.retired?.map(r=>r.itemId)||[]);
+  const readPool=poolItems(pool).filter(p=>p.kind===kind&&poolDate(p.verify?.gpt)&&!retired.has(p.itemId))
+    .map(p=>({...p,id:p.itemId,pool:poolDescriptor(p,pool)}));
+  const rereadMap=new Map();
+  // 今天已讀過的篇章排在最後，只在完全沒有其他已讀篇時才用（避免整篇缺題）。
+  for(const p of [...readPool,...fallback]) {
+    const last=readOn(p);
+    if(!last||selector.selected.some(r=>r.id===p.id)) continue;
+    const k=p.edition||poolNormalize(p.text)||p.id;
+    if(!rereadMap.has(k)) rereadMap.set(k,{...p,reread:true,lastRead:last});
+  }
+  const reread=[...rereadMap.values()].sort((a,b)=>Number(a.lastRead>=day)-Number(b.lastRead>=day)||a.lastRead.localeCompare(b.lastRead)||
+    score(b.readingFocus||b.focus)-score(a.readingFocus||a.focus)||String(a.id).localeCompare(String(b.id)));
+  return {active:[...uniqueActive.values()], fallback:[...unique.values()].filter(p=>!activeText.has(poolNormalize(p.text))), reread};
+}
+
+function poolReadingRun(p,key,day) {
+  const reviewedSource=p.pool?structuredClone(p):null;
+  const data=reviewedSource?reviewedReadingData(reviewedSource,p.id):p.external?sourceReadingData(p.raw):schoolReadingData(p.raw);
+  const details=p.pool?p.questions.map(q=>({subSkill:q.subSkill,evidenceLine:q.evidenceLine})):
+    data.q.map(q=>({subSkill:q.subSkill||({DETAIL:'細節',MAIN_IDEA:'主旨或標題',CONTEXT_INTEGRATION:'跨句證據',INTEGRATION:'跨句證據'}[q.tag]||q.tag)}));
+  return {id:crypto.randomUUID(),date:day,mission:key,data,pool:p.pool||null,poolReadingDetails:details,
+    ...(reviewedSource?{reviewedSource,reviewId:p.id}:{}),pos:0,phase:'answer',
+    rows:[],hints:[],repairs:[],complete:false,repeated:!!p.reread,...(p.reread?{readingStatus:'已讀再練',lastRead:p.lastRead}:{}),
+    started:new Date().toISOString()};
+}
+
+function poolChineseReading(p,kind,history,day) {
+  const rows=p.pool?p.questions:p.items.map(([skill,stem,options,answer,explain])=>({skill,subSkill:skill,stem,options,answer,explain}));
+  return rows.map((q,i)=>{
+    const subSkill=q.subSkill||q.skill;
+    const hits=history.filter(r=>r.kind===kind&&r.family===kind+':'+subSkill)
+      .map(r=>({...r,question:{cn60ReviewWindow:r.reviewWindow}}));
+    const due=cn60ReviewWindow(hits,day);
+    return cn40QuestionSnapshot({id:p.id+'-'+(i+1),group:'external',skill:q.skill,subSkill,concept:p.title+' · '+subSkill,
+      stem:q.stem,opts:q.options,ans:q.options[q.answer],explain:q.explain+(q.evidenceLine?' 原文依據：'+q.evidenceLine:''),
+      hint:'回到本文找出能直接支持答案的詞句。',passageId:p.id,passageTitle:p.title,passageText:p.text,
+      source:p.pool?p.source.ref:p.source,reference:p.pool?p.source.url:p.url,passageAuthor:p.pool?p.source.ref:p.source,
+      origin:p.reread?'已讀再練':'自編閱讀題',level:0,dailyCategory:kind+'閱讀',readingRepeat:!!p.reread,
+      scheduledProbe:due>0,cn60ReviewWindow:due,pool:p.pool||null},'mixed:'+i);
+  });
+}
+
+function poolGrammarQuestion(item,pool,scope) {
+  const raw=item.bankRef?poolBank('english',item.bankRef):item;
+  const q=examQuestion(raw,scope);
+  q[4]=item.bankRef||item.itemId;
+  q[8]={...q[8],skill:item.skill,topic:item.concept,source:item.source.ref,origin:item.origin,
+    helper:item.helper,pool:poolDescriptor(item,pool)};
+  return q;
+}
+
+function poolChineseQuestion(item,pool) {
+  const raw=item.bankRef?poolBank('chinese',item.bankRef):
+    {id:item.itemId,group:'shape',concept:item.concept,skill:item.skill,stem:item.stem,opts:item.options,ans:item.answer,
+      explain:item.explain,hint:item.helper.rule,source:item.source.ref,origin:item.origin,level:0};
+  return {...raw,pool:poolDescriptor(item,pool),scheduledProbe:item.tier===1,cn60ReviewWindow:item.reviewWindow,
+    dailyCategory:['字形改錯','成語'].includes(item.slotCategory)?'一般混合':item.slotCategory};
+}
+
+const poolBaseGrammar=dailyGrammar;
+const poolBaseWords=dailyWords;
+const poolBaseChineseLanguage=cn60Language;
+
+// relax 0：完全不衝突；1：允許與今天較早回合同考點／同換句組（不同題）；
+// 2：再允許同一回內同考點（不同題）；3：再允許今天較早回合出過的同一題。題目池題目只用 0。
+function poolFallbackOk(selector,ref,relax=0) {
+  if(selector.selected.some(r=>r.id===ref.id)) return false;
+  if(relax<2&&selector.selected.some(r=>selector.conflicts(ref,r,true))) return false;
+  if(relax<3&&selector.today.some(r=>r.id===ref.id)) return false;
+  if(relax<1&&selector.today.some(r=>selector.conflicts(ref,r,false))) return false;
+  return true;
+}
+
+function poolMakeSnapshot(key,day) {
+  const pool=S.practicePool, selector=poolSelector(pool,day,key);
+  const {evidence}=selector.history;
+  const gaps={}, passages={};
+  let rereads=null;
+  for(const kind of POOL_KINDS) {
+    const {active,fallback,reread}=poolAvailableReading(kind,selector,pool);
+    const choice=active[0]||fallback[0]||reread[0]||null;
+    passages[kind]=choice;
+    if(choice) selector.add({...choice.pool,id:choice.id});
+    if(!active.length) gaps[kind]=5;
+    if(choice?.reread) (rereads||={})[kind]={id:choice.id,title:choice.title,lastRead:choice.lastRead};
+  }
+  function pick(category, count, baseline, expanded, maker, kind) {
+    const available=poolItems(pool).filter(q=>poolEntryKind(q)===category&&selector.eligible(q));
+    const list=[];
+    function add(q, relax=0) {
+      const ref=poolQuestionRef(q,kind);
+      if(!poolFallbackOk(selector,ref,relax)) return false;
+      selector.add(ref);
+      list.push(q);
+      return true;
+    }
+    const reserve=category==='四季時間詞回測'||category==='易混字音回測';
+    if(reserve) {
+      const due=selector.order(available).filter(item=>item.tier===1||item.tier===2);
+      for(const item of due) if(list.length<count/2&&selector.eligible(item)) add(maker(item));
+      for(const q of baseline) {
+        if(list.length>=count/2) break;
+        const family=cn40Family(q), latest=evidence.findLast(row=>row.family===family&&row.kind==='language');
+        if(q.scheduledProbe||latest?.correct===false) add(q);
+      }
+    }
+    for(const item of selector.order(available)) {
+      if(list.length>=count) break;
+      if(selector.eligible(item)) add(maker(item));
+    }
+    gaps[category]=count-list.filter(q=>poolQuestionRef(q,kind).poolItemId).length;
+    // 網站原邏輯補位：先找不衝突的題；仍不足時逐步放寬（同日同考點→同回同考點→同日原題），
+    // 題量維持不變，證據類別由作答時判定為「同日教學後」或「重複原題」。
+    for(let relax=0;relax<=3&&list.length<count;relax++) for(const q of [...baseline,...expanded]) {
+      if(list.length>=count) break;
+      add(q,relax);
+    }
+    return list;
+  }
+  const grammarBase=poolBaseGrammar(), activeUnit=latestWeeklyUnit().unit;
+  const rawGrammar=EXAM_QUESTIONS.filter(q=>Array.isArray(q.options)&&q.options.includes(q.answer)&&!q.passage);
+  const grammar=[
+    ...pick('grammarNewUnit',15,grammarBase.filter(q=>q[7]==='new'),
+      rawGrammar.filter(q=>q.unit===activeUnit).map(q=>examQuestion(q,'new')),q=>poolGrammarQuestion(q,pool,'new'),'grammar'),
+    ...pick('grammarReview',25,grammarBase.filter(q=>q[7]!=='new'),
+      rawGrammar.filter(q=>q.unit!==activeUnit).map(q=>examQuestion(q,'review')),q=>poolGrammarQuestion(q,pool,'review'),'grammar'),
+  ];
+  const wordItems=new Map(selector.order((pool?.english.words||[]).filter(selector.eligible))
+    .map(item=>[wordKey(item.word),item]).slice(0,20));
+  const status=vocabularyStatus, reportStatus=reviewWordStatus, examplesFor=wordClozeExamples, wordEvidenceFor=vocabularyEvidence;
+  const dateFor=localEventDate;
+  const boost=(original,word,mode,events)=>{
+    const record=original(word,mode,events), item=wordItems.get(wordKey(word));
+    return item&&record.priority<100&&(item.mode==='any'||item.mode===mode)?{...record,priority:Math.min(-6,record.priority)}:record;
+  };
+  let wordBase;
+  const wordExtra={};
+  try {
+    localEventDate=poolActualDay;
+    const examples=examplesFor(), wordEvidence=wordEvidenceFor();
+    wordClozeExamples=()=>examples;
+    vocabularyEvidence=()=>wordEvidence;
+    vocabularyStatus=(word,mode,events)=>boost(status,word,mode,events);
+    reviewWordStatus=(word,mode,events)=>boost(reportStatus,word,mode,events);
+    wordBase=poolBaseWords();
+    for(const scope of ['new','existing']) {
+      const bank=libraryWords(scope==='new'?'new':undefined), modes=scope==='new'?newWordModes:reviewWordModes;
+      const chosen=selectVocabulary(bank,Math.min(bank.length,scope==='new'?30:80),scope);
+      const assessment=scope==='new'?vocabularyStatus:reviewWordStatus;
+      wordExtra[scope]=chosen.flatMap(({w,mode})=>
+        [...new Set([mode,...modes])].filter(m=>assessment(w[0],m,wordEvidence).priority<100)
+          .map(m=>vocabularyQuestion({w,mode:m},bank)).filter(Boolean).map(q=>{q[6]=scope;return q;}));
+    }
+  } finally {
+    vocabularyStatus=status;
+    reviewWordStatus=reportStatus;
+    wordClozeExamples=examplesFor;
+    vocabularyEvidence=wordEvidenceFor;
+    localEventDate=dateFor;
+  }
+  const words=[];
+  for(const [scope,count] of [['new',15],['existing',25]]) {
+    const base=wordBase.filter(q=>q[6]===scope);
+    for(let relax=0;relax<=3&&words.filter(q=>q[6]===scope).length<count;relax++) for(const original of [...base,...wordExtra[scope]]) {
+      if(words.filter(q=>q[6]===scope).length>=count) break;
+      const q=structuredClone(original), item=wordItems.get(wordKey(q[4]));
+      if(relax===0&&item&&selector.eligible(item)&&(item.mode==='any'||item.mode===q[5])) q[8]={...q[8],pool:poolDescriptor(item,pool)};
+      const ref=poolQuestionRef(q,'words');
+      if(!poolFallbackOk(selector,ref,relax)) continue;
+      selector.add(ref);
+      words.push(q);
+    }
+  }
+  gaps.words=Math.max(0,20-words.filter(q=>q[8]?.pool).length);
+  const cnFirst=cn40First, cnHistory=cnFirst();
+  let baseline;
+  try {
+    cn40First=()=>cnHistory;
+    baseline=poolBaseChineseLanguage({questions:{mixed:cn80Select()}},cnHistory,day);
+  } finally {cn40First=cnFirst;}
+  const byCategory=[
+    ['四季時間詞回測',0,8,cn33Questions.filter(cn60SeasonTerms)],
+    ['易混字音回測',8,8,cn80Pool().filter(q=>!cn60SeasonTerms(q)&&cn60IsSound(q))],
+    ['文言強化',16,10,[]],
+    ['字形改錯',26,8,cn80Pool().filter(q=>/字形|改錯字/.test(q.skill))],
+    ['成語',34,8,cn80Pool().filter(q=>/成語/.test(q.skill))],
+    ['一般混合',42,4,[]],
+    ['一般補足',46,4,cn80Pool()],
+  ];
+  const language=byCategory.flatMap(([name,start,count,extra])=>pick(name,count,baseline.slice(start,start+count),extra,
+    q=>poolChineseQuestion(q,pool),'language').map(q=>({...q,dailyCategory:start<26?name:'一般混合'})));
+  const chinese=[...language,...['白話','文言'].flatMap(kind=>passages[kind]?poolChineseReading(passages[kind],kind,evidence,day):[])]
+    .map((q,index)=>cn40QuestionSnapshot(q,'mixed:'+index));
+  const earlierKeys=new Set(evidence.filter(row=>row.day===day&&row.round&&row.round!==key).map(row=>row.round));
+  for(const previous of Object.keys(poolRounds())) if(poolDay(previous)===day&&previous!==key) earlierKeys.add(previous);
+  return {key,day,roundOfDay:earlierKeys.size+1,created:new Date().toISOString(),poolId:pool?.poolId||null,poolRevision:pool?.revision||null,
+    grammar,words,chinese,passages,uncovered:Object.fromEntries(Object.entries(gaps).filter(([,count])=>count>0)),
+    missingReading:POOL_KINDS.filter(kind=>!passages[kind]),rereadReading:rereads||{}};
+}
+
+function poolInstallRound(round) {
+  const c=initCampaign();
+  if(!S.readingOne) S.readingOne={version:1,sinceMission:round.day,enabled:round.created};
+  (c.poolRounds||={})[round.key]=round;
+  c.activeMissionDay=round.key;
+  reviewedMissionsEnabled=true;
+  cn40Store().plans[round.key+':80']={id:crypto.randomUUID(),mission:round.key,created:round.created,curriculum:30,
+    policy:60,tasks:{},questions:{mixed:round.chinese},shortage:0,poolRound:true};
+  return round;
+}
+
+function poolNextKey(day) {
+  const c=initCampaign();
+  const existing=[...Object.keys(poolRounds()),...Object.keys(c.plans),...Object.keys(c.reviewedMissions||{}),
+    ...Object.values(cn40Store().plans).map(p=>p.mission),c.activeMissionDay].filter(key=>poolDay(key)===day);
+  return day+'-r'+String(Math.max(0,...existing.map(poolOrdinal))+1).padStart(4,'0');
+}
+const poolBeforeCnPlan=cn80Plan;
+cn80Plan=function(...args) {
+  const key=missionDate(), round=poolRound(key);
+  return round&&(!args.length||args[0]===key)?cn40Store().plans[key+':80']:poolBeforeCnPlan(...args);
+};
+const poolBeforeCnTasks=cn40Tasks;
+cn40Tasks=function(p) {
+  const tasks=poolBeforeCnTasks(p);
+  return p?.poolRound?tasks.map(([key,title,,...rest])=>[key,title,p.questions[key].length,...rest]):tasks;
+};
+dailyGrammar=function(...args) {return poolRound(missionDate())?.grammar||poolBaseGrammar(...args);};
+dailyWords=function(...args) {return poolRound(missionDate())?.words||poolBaseWords(...args);};
+
+const poolBeforeReading=startReading;
+startReading=function(...args) {
+  const key=missionDate(), round=poolRound(key), c=initCampaign();
+  if(!round) return poolBeforeReading(...args);
+  if(c.reading&&!c.reading.complete&&c.reading.phase!=='done') {page('reading');return;}
+  if(taskDone('read')) {page('daily');return;}
+  if(!round.passages['英文閱讀']) {note('閱讀斷炊：這一回沒有可用的新英文文章。');return;}
+  if(busy()||towerBusy()) return;
+  c.reading=poolReadingRun(round.passages['英文閱讀'],key,date());
+  page('reading');
+};
+
+function poolInProgress() {
+  const c=initCampaign();
+  const englishExtras=[S.active,...Object.values(progressStore()),...S.sessions].some(a=>a?.extraMission&&!a.complete&&
+    (poolDay(a.extraMission)===date()||a===S.active));
+  const chineseExtras=cn40Runs().some(r=>!r.complete&&(r.cn40Scope==='extra'||r.bonusPlan)&&
+    (r===cnState().active||poolDay(r.mission)===date()));
+  return englishExtras||chineseExtras||!!(c.reading&&!c.reading.complete&&c.reading.phase!=='done');
+}
+function poolRoundInProgress() {
+  const key=missionDate(), c=initCampaign(), round=poolRound(key);
+  const cn=round?cn40Store().plans[key+':80']:Object.values(cn40Store().plans).find(p=>p.mission===key);
+  const activities=missionRecords(key);
+  const started=activities.sessions.some(a=>a.rows.length)||activities.readings.some(a=>a.rows.length)||cn&&Object.keys(cn.tasks).length;
+  const english=round?['grammar','words','read'].every(t=>poolTaskResolved(round,t)):rewardDailyComplete(key);
+  return !!started&&(!english||!!cn&&!cn40Complete(cn));
+}
+function poolCurrentComplete() {
+  const key=missionDate(), round=poolRound(key);
+  const english=round?['grammar','words','read'].every(task=>poolTaskResolved(round,task)):rewardDailyComplete(key);
+  const cn=cn80Plan();
+  return !!english&&(round&&!round.chinese.length||cn40Complete(cn))&&!poolInProgress();
+}
+function poolTaskResolved(round,task) {
+  if(task==='read') return !round.passages['英文閱讀']||rewardTaskComplete(round.key,'read');
+  const count=round[task].length;
+  return !count||missionRecords(round.key).sessions.some(a=>a.task===task&&a.complete&&
+    new Set(a.rows.map(row=>row.q)).size===count&&questions(a).every((_,i)=>a.rows.findLast(row=>row.q===i)?.correct===true));
+}
+const poolBeforeTaskDone=taskDone;
+taskDone=function(task) {
+  const round=poolRound(missionDate());
+  return round&&['grammar','words','read'].includes(task)?poolTaskResolved(round,task):poolBeforeTaskDone(task);
+};
+function startNextPracticeRound() {
+  if(!poolCurrentComplete()) {note('請先完成目前的兩科練習、訂正或進行中的加碼。');return false;}
+  settleDailyRewards();
+  const today=date(), key=poolNextKey(today), c=initCampaign(), current=c.activeMissionDay;
+  let round;
+  c.activeMissionDay=key;
+  try {round=poolMakeSnapshot(key,today);}
+  finally {c.activeMissionDay=current;}
+  if(!round.grammar.length&&!round.words.length&&!round.chinese.length&&!round.passages['英文閱讀']) {
+    note('今天已用完可練的新題目，請家長補充題目池。');
+    return false;
+  }
+  poolInstallRound(round);
+  save();
+  page('daily');
+  return true;
+}
+
+const poolExtraAvailable=extraAvailable;
+extraAvailable=function(task,key=missionDate()) {
+  if(!poolExtraAvailable(task,key)) return false;
+  return !extraStudyState().claims.some(c=>c.task===task&&poolDay(c.mission)===poolDay(key));
+};
+const poolGrantExtra=grantExtraStudyReward;
+grantExtraStudyReward=function(activity) {
+  if(!extraAvailable(activity.extraTask,activity.extraMission)) return false;
+  return poolGrantExtra(activity);
+};
+
+
+function poolEvidence(row, run, ref, prior) {
+  const day=poolActualDay(row,run.date), key=run.mission||run.extraMission||row.mission||null;
+  const selector=poolSelector(S.practicePool,day,key,prior);
+  const group=selector.groups(ref);
+  const shares=other=>other.family&&other.family===ref.family||[...selector.groups(other)].some(g=>group.has(g));
+  const dayEvidence=prior.evidence.filter(x=>x.day===day);
+  const earlierRound=dayEvidence.some(x=>x.round&&x.round!==key&&shares(x))||
+    selector.today.some(x=>shares(x));
+  const taught=dayEvidence.some(shares)||row.teachingExposure||row.context==='同日教後題'||
+    (ref.kind!=='英文閱讀'&&(S.examTeachingHistory||[]).some(e=>e.day===day&&e.skill===ref.family));
+  let evidenceClass='unknown';
+  if((row.attempt??1)>1) evidenceClass='訂正／同日教後確認';
+  else if(['hint','word_hint'].includes(row.help)||row.lookupExposure) evidenceClass='提示或查字後';
+  else if(earlierRound||taught) evidenceClass='同日教學後';
+  else if(prior.evidence.some(x=>x.id===ref.id)) evidenceClass='重複原題';
+  else if(row.help==='none'&&ref.family&&prior.evidence.some(x=>x.day<day&&x.family===ref.family&&x.correct===false)) evidenceClass='跨天回測';
+  else if(row.help==='none'&&ref.family&&poolDate(day)) evidenceClass='首次獨立';
+  return {roundKey:key,roundOfDay:key?(poolRound(key)?.roundOfDay||poolOrdinal(key)||1):null,
+    poolId:ref.poolId||null,poolRevision:ref.poolRevision||null,poolItemId:ref.poolItemId||null,tier:ref.tier||null,
+    family:ref.family||null,variantGroup:ref.variantGroup||[...group][0]||null,evidenceGoal:ref.evidenceGoal||null,
+    sameDayPriorExposure:!!earlierRound,evidenceClass,...(ref.subSkill?{subSkill:ref.subSkill}:{})};
+}
+
+function poolCapture(run,before,prior,toRef) {
+  if(!run||run.rows.length===before) return;
+  for(const row of run.rows.slice(before)) Object.assign(row,poolEvidence(row,run,toRef(row),prior));
+}
+
+const poolBeforeAnswer=answer;
+answer=function(...args) {
+  const a=S.active, n=a?.rows.length, q=a&&questions(a)[a.pos], prior=a?poolHistory():null;
+  poolBeforeAnswer(...args);
+  if(a&&q&&a.rows.length>n) {
+    poolCapture(a,n,prior,()=>poolQuestionRef(q,a.zone===1?'words':'grammar'));
+    const row=a.rows.at(-1), event=reviewStore().events.find(e=>e.id===a.id+':'+row.q);
+    if(event&&row.attempt===1) {
+      const ref=poolQuestionRef(q,a.zone===1?'words':'grammar');
+      const fields=poolEvidence(row,a,ref,prior);
+      Object.assign(event,fields);
+      if(!['首次獨立','跨天回測'].includes(row.evidenceClass)) event.independent=false;
+    }
+    save();
+  }
+};
+const poolBeforeReadingAnswer=readingAnswer;
+readingAnswer=function(...args) {
+  const a=initCampaign().reading,n=a?.rows.length,prior=a?poolHistory():null;
+  poolBeforeReadingAnswer(...args);
+  if(a&&a.rows.length>n) {
+    poolCapture(a,n,prior,row=>{
+      const raw=a.data.q[row.q], subSkill=a.poolReadingDetails?.[row.q]?.subSkill||raw.tag;
+      return {...a.pool,id:raw.id||a.data.id+':'+row.q,family:'英文閱讀:'+subSkill,kind:'英文閱讀',subSkill};
+    });
+    save();
+  }
+};
+const poolBeforeReadingScreen=readingScreen;
+readingScreen=function(...args) {
+  poolBeforeReadingScreen(...args);
+  const activity=initCampaign().reading;
+  const evidence=activity?.poolReadingDetails?.[activity.pos]?.evidenceLine;
+  if(activity?.phase==='feedback'&&evidence) $('#app').insertAdjacentHTML('beforeend','<p class="muted">原文依據：'+E(evidence)+'</p>');
+};
+const poolBeforeRepair=repairAnswer;
+repairAnswer=function(q,i) {
+  const a=initCampaign().reading, before=a?.repairs.length;
+  poolBeforeRepair(q,i);
+  if(a&&a.repairs.length>before) {
+    const first=a.rows.find(r=>r.q===q);
+    (a.poolCorrections||=[]).push({q,time:new Date().toISOString(),attempt:2,evidenceClass:'訂正／同日教後確認',
+      ...Object.fromEntries(['roundKey','roundOfDay','poolId','poolRevision','poolItemId','tier','variantGroup','evidenceGoal','sameDayPriorExposure','subSkill']
+        .map(key=>[key,first?.[key]??null]))});
+    save();
+  }
+};
+const poolBeforeChineseAnswer=cnAnswer;
+cnAnswer=function(...args) {
+  const a=cnState().active, q=a?.questions[a.pos], n=a?.rows.length, prior=a?poolHistory():null;
+  poolBeforeChineseAnswer(...args);
+  if(a&&q&&a.rows.length>n) {
+    const kind=q.passageId?(q.dailyCategory==='文言閱讀'?'文言':'白話'):'language';
+    poolCapture(a,n,prior,()=>({...poolQuestionRef(q,kind),subSkill:q.subSkill||null}));
+    const row=a.rows.at(-1);
+    if(!['首次獨立','跨天回測'].includes(row.evidenceClass)) row.independent=false;
+    save();
+  }
+};
+const poolBeforeChineseCorrection=cn40Acknowledge;
+cn40Acknowledge=function(...args) {
+  const a=cnState().active, n=a?.corrections?.length;
+  poolBeforeChineseCorrection(...args);
+  if(a&&a.corrections?.length>n) {
+    const last=a.corrections.at(-1), first=a.rows.find(r=>r.q===last.q);
+    for(const key of ['roundKey','roundOfDay','poolId','poolRevision','poolItemId','tier','variantGroup','evidenceGoal','sameDayPriorExposure','subSkill']) last[key]=first?.[key]??null;
+    last.evidenceClass='訂正／同日教後確認';
+    save();
+  }
+};
+
+function poolRoundList(day, history=poolHistory()) {
+  const result=new Map();
+  function use(key,start,end,task,rows,used=[]) {
+    if(!key||!rows?.length) return;
+    const entry=result.get(key)||{roundKey:key,roundOfDay:poolRound(key)?.roundOfDay||poolOrdinal(key)||1,
+      started:start||null,ended:null,tasks:{},poolItems:[]};
+    if(start&&(!entry.started||start<entry.started)) entry.started=start;
+    if(end&&(!entry.ended||end>entry.ended)) entry.ended=end;
+    entry.tasks[task]=(entry.tasks[task]||0)+new Set(rows.filter(r=>(r.attempt??1)===1).map(r=>r.q)).size;
+    entry.poolItems=[...new Set([...entry.poolItems,...used,...rows.map(x=>x.poolItemId).filter(Boolean)])];
+    if(poolRound(key)) {
+      entry.uncovered=poolRound(key).uncovered;
+      entry.missingReading=poolRound(key).missingReading;
+    }
+    result.set(key,entry);
+  }
+  const relevant=(a)=>a.rows.filter(row=>poolActualDay(row,a.date)===day);
+  for(const a of history.sessions.values()) if(a.mission||a.extraMission)
+    use(a.mission||a.extraMission,a.started,a.ended,a.task||'加碼',relevant(a));
+  for(const a of history.englishReadings.values()) use(a.mission,a.started,a.ended,'英文閱讀',relevant(a));
+  for(const a of history.runs) if(a.mission||a.bonusPlan) {
+    const key=a.mission||cn40GetPlan(a.bonusPlan)?.mission;
+    use(key,a.started,a.ended,a.cn40Scope==='extra'||a.bonusPlan?'國文加碼':'國文',relevant(a));
+  }
+  return [...result.values()].sort((a,b)=>a.roundKey.localeCompare(b.roundKey));
+}
+
+function practicePoolStatus(day=date()) {
+  const pool=S.practicePool, history=poolHistory(), selector=poolSelector(pool,day,'',history);
+  const byDate=Map.groupBy(history.evidence.filter(e=>poolDate(e.day)),e=>e.day);
+  const dailyCounts=[...byDate.keys()].sort().slice(-7).map(d=>poolRoundList(d,history).length);
+  const use=dailyCounts.some(Boolean)?Math.min(3,Math.max(2,...dailyCounts)):3;
+  const tomorrow=poolOffset(day,1);
+  const classes={};
+  for(const [kind,quota] of Object.entries(POOL_QUOTAS)) {
+    if(kind==='一般補足') continue;
+    const nextSelector=poolSelector(pool,tomorrow,null,history);
+    const count=poolItems(pool).filter(x=>poolEntryKind(x)===kind&&
+      (selector.eligible(x)||nextSelector.eligible(x)&&!selector.today.some(r=>selector.conflicts({id:x.itemId,variantGroup:x.variantGroup},r,false)))).length;
+    classes[kind]={count,rounds:count/quota};
+  }
+  const reading=Object.fromEntries(POOL_KINDS.map(kind=>{
+    const {active,fallback,reread}=poolAvailableReading(kind,selector,pool);
+    return [kind,{count:active.length,days:active.length/use,backup:active.length+fallback.length,
+      backupDays:(active.length+fallback.length)/use,exhausted:!active.length&&!fallback.length,rereadable:reread.length}];
+  }));
+  const missingDue=[], cnByFamily=Map.groupBy(cn40First(),row=>cn40Family(row.question));
+  const enById=new Map(reviewStore().events.filter(e=>e.snapshot?.[4]).map(e=>[e.snapshot[4],e.snapshot]));
+  const wrong=Map.groupBy(history.evidence.filter(e=>e.correct===false&&e.family),e=>e.family);
+  for(const [family,rows] of wrong) {
+    const last=rows.at(-1), raw=last.kind==='language'&&cnByFamily.get(family);
+    const cnDue=raw?.length&&cn60ReviewWindow(raw,day);
+    const due=cnDue||(last.kind==='grammar'&&last.day<day&&
+      enById.has(last.id)&&grammarQuestionDue(enById.get(last.id)));
+    if(due&&!poolItems(pool).some(q=>q.tier===1&&q.family===family&&selector.eligible(q))) missingDue.push(family);
+  }
+  const exhausted=POOL_KINDS.filter(k=>reading[k].exhausted);
+  const red=Object.entries(classes).filter(([,v])=>v.rounds<1).map(([k])=>k)
+    .concat(POOL_KINDS.filter(k=>reading[k].days<1));
+  if(missingDue.length) red.push('到期考點沒有可用題');
+  if(pool&&pool.coverage.through<day) red.push('題目池已過涵蓋日期');
+  const yellow=Object.entries(classes).filter(([,v])=>v.rounds<3).map(([k])=>k)
+    .concat(POOL_KINDS.filter(k=>reading[k].days<2));
+  if(pool?.coverage.through===day) yellow.push('題目池涵蓋至今天');
+  return {day,poolId:pool?.poolId||null,revision:pool?.revision||0,coverage:pool?.coverage||null,
+    level:red.length?'紅燈':yellow.length?'黃燈':'正常',red,yellow,dailyReadingUse:use,classes,reading,exhausted,
+    rounds:poolRoundList(day,history),missingDue,expired:poolItems(pool).filter(q=>q.latestDate&&q.latestDate<day).map(q=>q.itemId),
+    todayItems:[...new Set(selector.today.flatMap(r=>[r.poolItemId,r.id]).filter(Boolean))]};
+}
+
+function practicePoolSummary(status) {
+  return [
+    ...(status.exhausted.length?['新文章用完：'+status.exhausted.join('、')+'（會改出最久前讀過的篇章，標「已讀再練」，不算新閱讀）']:[]),
+    '題目池 '+(status.poolId||'尚未匯入')+' · 第 '+status.revision+' 版 · '+status.level,
+    '題量 '+Object.entries(status.classes).map(([k,v])=>k+' '+v.count+'題／約'+v.rounds.toFixed(1)+'回').join('；'),
+    '篇章 '+Object.entries(status.reading).map(([k,v])=>k+' '+v.days.toFixed(1)+'天（含網站備用 '+v.backupDays.toFixed(1)+'天）').join('；'),
+    ...(status.missingDue.length?['到期缺題：'+status.missingDue.join('、')]:[]),
+    ...(status.expired.length?['過期題：'+status.expired.join('、')]:[]),
+  ];
+}
+
+async function importPracticePool(input) {
+  const file=input.files?.[0];
+  input.value='';
+  if(!file) return;
+  try {
+    if(file.size>1_000_000) throw Error('題目池上限為 1 MB');
+    const payload=JSON.parse((await file.text()).replace(/^\uFEFF/,''));
+    if(payload.format==='tz-pool-patch'&&file.size>300_000) throw Error('補丁上限為 300 KB');
+    const error=applyPracticePool(payload);
+    if(error) throw Error(error);
+    focusedParentEnglish();
+    note('已匯入題目池第 '+S.practicePool.revision+' 版，供下一回挑題。');
+  } catch(error) {note('匯入失敗：'+error.message);}
+}
+const poolBeforeParent=focusedParentEnglish;
+focusedParentEnglish=function(...args) {
+  poolBeforeParent(...args);
+  const status=practicePoolStatus();
+  $('#app').insertAdjacentHTML('afterbegin','<section class="panel" aria-label="多日題目池"><h2>多日題目池</h2>'+
+    practicePoolSummary(status).map(line=>'<p>'+E(line)+'</p>').join('')+
+    '<label for="practicePoolFile">匯入題目池或每晚補丁 JSON</label> '+
+    '<input id="practicePoolFile" type="file" accept=".json,application/json" onchange="importPracticePool(this)">'+
+    '<details><summary>今天各回題目池使用情形</summary>'+status.rounds.map(round=>
+      '<p>'+E(round.roundKey)+' · '+E(round.poolItems.join('、')||'未使用題目池')+'</p>').join('')+'</details></section>');
+};
+function poolCompletionLine() {
+  if(!poolCurrentComplete()) return '';
+  const status=practicePoolStatus();
+  return '<div class="panel">'+btn('開始下一回','startNextPracticeRound()','primary')+
+    (status.level!=='正常'?'<p>記得請家長今晚幫你補新題目。</p>':'')+'</div>';
+}
+const poolBeforeEnglishHub=focusedEnglishHub;
+focusedEnglishHub=function(...args) {
+  const html=poolBeforeEnglishHub(...args).replace('本回已完成並保存。請家長匯出後上傳，評估完成再開啟下一回。','本回已完成並保存。');
+  const round=poolRound(missionDate());
+  const available=round?round.grammar.length+round.words.length+(round.passages['英文閱讀']?5:0):85;
+  const reread=round?.rereadReading?.['英文閱讀'];
+  return html+(available<85?'<p role="status">本回可練 '+available+'／85 題。題目池未覆蓋。'+
+    (round.missingReading.includes('英文閱讀')?'閱讀斷炊：缺新英文篇章。':'')+'</p>':'')+
+    (reread?'<p role="status">今天的英文閱讀是已讀再練：《'+E(reread.title||reread.id)+'》（上次 '+E(reread.lastRead)+'）。</p>':'')+poolCompletionLine();
+};
+const poolBeforeChineseHub=focusedChineseHub;
+focusedChineseHub=function(...args) {
+  const round=poolRound(missionDate());
+  const rereads=['白話','文言'].filter(k=>round?.rereadReading?.[k]).map(k=>k+'《'+E(round.rereadReading[k].title||round.rereadReading[k].id)+'》');
+  const alert=(round&&round.chinese.length<60?'<p role="status">本回可練 '+round.chinese.length+'／60 題。題目池未覆蓋。'+
+    (round.missingReading.some(k=>k!=='英文閱讀')?'閱讀斷炊：缺新國文篇章。':'')+'</p>':'')+
+    (rereads.length?'<p role="status">本回國文閱讀為已讀再練：'+rereads.join('、')+'。</p>':'');
+  return poolBeforeChineseHub(...args)+alert+poolCompletionLine();
+};
+
+const poolBeforeReport=parentReport;
+parentReport=function(...args) {
+  const report=poolBeforeReport(...args), status=practicePoolStatus(report.date);
+  report.text=practicePoolSummary(status).join('\n')+'\n\n'+report.text+'\n【逐回列表與題目池使用情形】\n'+
+    status.rounds.map(r=>JSON.stringify({...r,poolNote:r.uncovered&&Object.keys(r.uncovered).length?'題目池未覆蓋':null})).join('\n');
+  return report;
+};
+const poolBeforeValid=valid;
+valid=function(s) {
+  if(!poolBeforeValid(s)) return false;
+  try {return !Object.hasOwn(s,'practicePool')||!poolShapeError(s.practicePool);}
+  catch {return false;}
+};
