@@ -208,7 +208,9 @@ function poolHistory() {
   }
   for(const a of sessions.values()) {
     const qs=questions(a);
-    for(const row of a.rows || []) if(qs[row.q]) push(a,row,poolQuestionRef(qs[row.q],a.zone===1?'words':'grammar'));
+    for(const row of a.rows || []) if(qs[row.q]) push(a,row,a.examReadingText?
+      {id:qs[row.q][4]||a.examReadingId+':'+row.q,family:'英文閱讀:'+(qs[row.q][8]?.subSkill||qs[row.q][8]?.skill||'閱讀'),kind:'英文閱讀'}:
+      poolQuestionRef(qs[row.q],a.zone===1?'words':'grammar'));
   }
   for(const r of englishReadings.values()) for(const row of r.rows) {
     const q=r.data.q[row.q];
