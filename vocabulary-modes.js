@@ -53,6 +53,12 @@ function wordClozeExamples() {
     if (!stem || !gloss || index.has(key)) return;
     index.set(key, {gloss, stem, sentence, source});
   }
+  // 上課「單字&例句」的課本原句最優先（2026-12-02）。
+  if (typeof courseWordSentences !== 'undefined') {
+    for (const [word, gloss, stem] of courseWordSentences) {
+      add(word, gloss, stem, stem.replace('_____', stem.startsWith('_____') ? word[0].toUpperCase() + word.slice(1) : word), '上課單字例句');
+    }
+  }
   for (const [word, gloss, stem] of unit32WorksheetExamples) {
     add(word, gloss, stem, stem.replace('_____', word), unit32WorksheetSource);
   }
