@@ -1,6 +1,6 @@
-# 森林魔法學院 備用站
+# 森林魔法學院
 
-- 來源：Codex 專案 `work/unit32-exam-1129/site` 的 commit `4fe80b1`（Apply reviewed Claude Chinese practice plan and weighted rewards）的 `dist/`，未含 `dist/server`（雲端同步後端，靜態站用不到）。
-- 用途：GPT/Codex 額度用完時，由 Claude 套用題庫更新並發布。
-- **作答紀錄（完整存檔 JSON、今日 TXT）不放進這個 repo。** 換網址時，到「存檔與紀錄」用「選擇存檔 JSON」匯入上次匯出的檔案，進度就能接上。
-- 雲端同步（/api/save）在備用站沒有作用。
+- 主站（2026-12-01 起）：https://jacky011163-byte.github.io/tingzhen-practice-backup/ ，GitHub Pages 由 main 根目錄部署。
+- 最早來源：Codex 專案 `work/unit32-exam-1129/site` 的 commit `4fe80b1` 的 `dist/`（未含雲端同步後端）。2026-12-02 起規劃、出題、題目池與網站修改都由 Claude 負責，改動一律開 PR，家長說「發布」才合併。
+- 題目池：`practice-pool-data.js`（網站內建，開新回合時比本機新就自動套用）。題目要有 `verify.check`（發布前自我核對日期）才會出；舊題目池的 `verify.gpt` 仍相容。
+- 作答紀錄由 `auto-sync.js` 自動回傳到家長的私人 repo，**不放進這個公開 repo**。換電腦時才需要在「存檔與紀錄」匯出／匯入完整存檔。

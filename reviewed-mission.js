@@ -148,22 +148,6 @@ function applyReviewedMission(plan) {
   return '';
 }
 
-async function importReviewedMission(input) {
-  const file = input.files?.[0];
-  input.value = '';
-  if (!file) return;
-  try {
-    if (file.size > 60000) throw Error('file_too_large');
-    const plan = JSON.parse((await file.text()).replace(/^\uFEFF/,''));
-    const message = applyReviewedMission(plan);
-    if (message) { note(message); return; }
-    page('daily');
-    const applied = plan.chinese ? cn80Plan().reviewedChinese?.applied.length : null;
-    note(applied === null ? '已開啟下一回英文任務。' : '已開啟下一回。國文新卷軸安排優先題 ' + (applied || 0) + ' 道。');
-  } catch {
-    note('無法讀取這份英文計畫。請選擇已評估的計畫 JSON。');
-  }
-}
 
 const previousReviewedEnglishHub = focusedEnglishHub;
 focusedEnglishHub = function () {
@@ -172,16 +156,8 @@ focusedEnglishHub = function () {
   const finished = rewardDailyComplete(), label = missionDate().split('-r')[0];
   return html.replace('森林學院 · ' + E(missionDate()),'森林學院 · ' + E(label))
     .replace('今天的英文冒險','英文任務')
-    .replace('可以休息，進度會保存。',finished ? '本回已完成並保存。請家長匯出後上傳，評估完成再開啟下一回。' : '可以休息，進度會保存。') +
+    .replace('可以休息，進度會保存。',finished ? '本回已完成並保存。' : '可以休息，進度會保存。') +
     (finished ? '<nav class="focus-links" aria-label="自由複習">' +
       btn('自由練文法', "libraryPractice('grammar')") + btn('自由練單字', "libraryPractice('words')") + '</nav>' : '');
 };
 
-const previousReviewedParentEnglish = focusedParentEnglish;
-focusedParentEnglish = function () {
-  previousReviewedParentEnglish();
-  if (!reviewedMissionsEnabled) return;
-  $('#app').insertAdjacentHTML('afterbegin',
-    '<section class="panel"><h2>匯入下一回練習</h2><p>完成練習後，將全活動紀錄及完整存檔交給學習代理。收到核對後的英文或雙科計畫，在此選擇 JSON。</p>' +
-    '<label for="reviewedMissionFile">選擇評估後的計畫 JSON</label><input id="reviewedMissionFile" type="file" accept=".json,application/json" onchange="importReviewedMission(this)"></section>');
-};

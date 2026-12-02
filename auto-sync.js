@@ -159,10 +159,3 @@ function autoSyncDisable() {
 const autoSyncArchiveBase = archive;
 archive = function () { autoSyncArchiveBase(); $('#app').insertAdjacentHTML('afterbegin', autoSyncPanel()); };
 
-// GitHub 站沒有 chatgpt.site 的 /api/save，舊的「登入後雲端存檔」面板只會顯示連線失敗，改由自動回傳取代。
-if (!/chatgpt\.site$/.test(location.hostname) && typeof cloudCheck === 'function') {
-  cloudCheck = async function () { document.getElementById('cloud-panel')?.remove(); };
-  cloudSchedule = function () {};
-  cloudPanel = function () {};
-  document.getElementById('cloud-panel')?.remove();
-}

@@ -33,12 +33,14 @@ function poolEntryKind(item) {
   return item.slotCategory;
 }
 
+// 發布前核對：verify.check（Claude 自我核對日期，2026-12-02 起）；舊題目池用 verify.gpt，兩者擇一即可出題。
+function poolVerified(item) { return poolDate(item?.verify?.check) || poolDate(item?.verify?.gpt); }
 function poolEntryError(item) {
   if (!item || !/^(en|cn)-[a-z0-9][a-z0-9:_-]{0,110}$/i.test(item.itemId || '') ||
       ![1,2,3].includes(item.tier) || ![1,2,3,4,5].includes(item.priority) ||
       !poolDate(item.earliestDate) || (item.latestDate!=null && (!poolDate(item.latestDate)||item.latestDate<item.earliestDate)) ||
       !poolSource(item.source) || !poolText(item.variantGroup) || !poolDate(item.verify?.claude) ||
-      (item.verify.gpt!==null && !poolDate(item.verify.gpt))) return '題目識別、來源、日期或核對欄位無效';
+      (item.verify.gpt!=null && !poolDate(item.verify.gpt)) || (item.verify.check!=null && !poolDate(item.verify.check))) return '題目識別、來源、日期或核對欄位無效';
   const kind = poolEntryKind(item);
   const english = ['grammarReview','grammarNewUnit','words','英文閱讀'].includes(kind);
   if (!item.itemId.startsWith(english?'en-':'cn-') ||
@@ -251,7 +253,7 @@ function poolSelector(pool, day, key, history=poolHistory()) {
       within&&a.family&&a.family===b.family;
   }
   function eligible(item) {
-    if (!poolDate(item.verify?.gpt)||retired.has(item.itemId)||day<item.earliestDate||item.latestDate&&day>item.latestDate) return false;
+    if (!poolVerified(item)||retired.has(item.itemId)||day<item.earliestDate||item.latestDate&&day>item.latestDate) return false;
     const ref={...poolDescriptor(item,pool),id:item.itemId};
     if(today.some(r=>conflicts(ref,r,false))||selected.some(r=>conflicts(ref,r,true))) return false;
     if(item.requires) {
@@ -349,7 +351,7 @@ function poolAvailableReading(kind, selector, pool) {
   // 已讀再練：沒有新文章時，改出「最久以前讀過」的篇章（今天讀過的不出），並標記已讀再練。
   const day=selector.day||date();
   const retired=new Set(pool?.retired?.map(r=>r.itemId)||[]);
-  const readPool=poolItems(pool).filter(p=>p.kind===kind&&poolDate(p.verify?.gpt)&&!retired.has(p.itemId))
+  const readPool=poolItems(pool).filter(p=>p.kind===kind&&poolVerified(p)&&!retired.has(p.itemId))
     .map(p=>({...p,id:p.itemId,pool:poolDescriptor(p,pool)}));
   const rereadMap=new Map();
   // 今天已讀過的篇章排在最後，只在完全沒有其他已讀篇時才用（避免整篇缺題）。
@@ -633,7 +635,7 @@ function startNextPracticeRound() {
   try {round=poolMakeSnapshot(key,today);}
   finally {c.activeMissionDay=current;}
   if(!round.grammar.length&&!round.words.length&&!round.chinese.length&&!round.passages['英文閱讀']) {
-    note('今天已用完可練的新題目，請家長補充題目池。');
+    note('今天已用完可練的新題目，今晚會自動補新題。');
     return false;
   }
   poolInstallRound(round);
@@ -834,28 +836,13 @@ function practicePoolSummary(status) {
   ];
 }
 
-async function importPracticePool(input) {
-  const file=input.files?.[0];
-  input.value='';
-  if(!file) return;
-  try {
-    if(file.size>1_000_000) throw Error('題目池上限為 1 MB');
-    const payload=JSON.parse((await file.text()).replace(/^\uFEFF/,''));
-    if(payload.format==='tz-pool-patch'&&file.size>300_000) throw Error('補丁上限為 300 KB');
-    const error=applyPracticePool(payload);
-    if(error) throw Error(error);
-    focusedParentEnglish();
-    note('已匯入題目池第 '+S.practicePool.revision+' 版，供下一回挑題。');
-  } catch(error) {note('匯入失敗：'+error.message);}
-}
 const poolBeforeParent=focusedParentEnglish;
 focusedParentEnglish=function(...args) {
   poolBeforeParent(...args);
   const status=practicePoolStatus();
   $('#app').insertAdjacentHTML('afterbegin','<section class="panel" aria-label="多日題目池"><h2>多日題目池</h2>'+
     practicePoolSummary(status).map(line=>'<p>'+E(line)+'</p>').join('')+
-    '<label for="practicePoolFile">匯入題目池或每晚補丁 JSON</label> '+
-    '<input id="practicePoolFile" type="file" accept=".json,application/json" onchange="importPracticePool(this)">'+
+    '<p class="muted">題目池由每晚交接自動更新進網站，家長不用匯入。</p>'+
     '<details><summary>今天各回題目池使用情形</summary>'+status.rounds.map(round=>
       '<p>'+E(round.roundKey)+' · '+E(round.poolItems.join('、')||'未使用題目池')+'</p>').join('')+'</details></section>');
 };
@@ -863,11 +850,11 @@ function poolCompletionLine() {
   if(!poolCurrentComplete()) return '';
   const status=practicePoolStatus();
   return '<div class="panel">'+btn('開始下一回','startNextPracticeRound()','primary')+
-    (status.level!=='正常'?'<p>記得請家長今晚幫你補新題目。</p>':'')+'</div>';
+    (status.level!=='正常'?'<p>今晚會自動補新題目。</p>':'')+'</div>';
 }
 const poolBeforeEnglishHub=focusedEnglishHub;
 focusedEnglishHub=function(...args) {
-  const html=poolBeforeEnglishHub(...args).replace('本回已完成並保存。請家長匯出後上傳，評估完成再開啟下一回。','本回已完成並保存。');
+  const html=poolBeforeEnglishHub(...args);
   const round=poolRound(missionDate());
   const available=round?round.grammar.length+round.words.length+(round.passages['英文閱讀']?5:0):85;
   const reread=round?.rereadReading?.['英文閱讀'];
