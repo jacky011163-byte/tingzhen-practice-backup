@@ -1,0 +1,21 @@
+.math-lab-home{max-width:860px;margin:auto;display:grid;gap:18px}
+.math-hero{background:radial-gradient(ellipse at 20% 0%,#f4f0dc,#d9d3b4)}
+.math-hero h1{margin:6px 0 10px}
+.math-sub{color:#f3deb0;font-size:20px;margin:10px 0 0}
+.math-card{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.math-card>div{flex:1}
+.math-card h2{margin:4px 0}
+.math-card progress{width:100%;height:10px}
+.math-lab .question.math-q{font-size:24px;line-height:1.8}
+.math-level{font-size:13px;margin-left:10px;padding:2px 10px;border:1px solid #a58b53;border-radius:20px;vertical-align:middle;font-family:system-ui,sans-serif}
+.math-parts{display:grid;gap:12px;margin:18px 0}
+.math-parts label{display:grid;grid-template-columns:minmax(90px,auto) 1fr minmax(40px,auto);gap:12px;align-items:center;font-size:19px}
+.math-parts input{font-size:24px;padding:12px}
+.math-parts input:disabled{opacity:.6}
+.math-parts em{font-style:normal;color:#5d563f}
+.math-steps{margin:8px 0 0;padding-left:24px;line-height:1.9}
+.math-lab .progress i.now{outline:2px solid #caa65c;outline-offset:2px}
+.math-review{display:grid;gap:12px;margin:16px 0}
+.math-review details.panel{padding:16px 20px}
+.math-review summary{cursor:pointer;font-size:18px}
+@media(max-width:600px){.math-card{flex-direction:column;align-items:stretch}.math-parts label{grid-template-columns:1fr auto}.math-parts label span{grid-column:1/-1}.math-lab .question.math-q{font-size:20px}}
